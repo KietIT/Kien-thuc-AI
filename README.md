@@ -4,6 +4,8 @@ Thư viện ôn tập cá nhân bằng tiếng Việt. Dự án dùng React, Typ
 
 ## Bản trên GitHub và Netlify
 
+Khi có commit mới được push lên `main`, Netlify tự build bằng Node.js 24 với `npm run build` và xuất bản thư mục `dist` lên [AI Atlas](https://kien-thuc-ai-kietit.netlify.app/). Kiểm tra [lịch sử triển khai](https://app.netlify.com/projects/kien-thuc-ai-kietit/deploys) theo mã commit. Nếu build lỗi, website tiếp tục phục vụ bản đã xuất bản gần nhất.
+
 Clone [Kien-thuc-AI](https://github.com/KietIT/Kien-thuc-AI), dùng Node.js 24 và chạy `npm ci` rồi `npm run dev`. Dùng `npm run build` để tạo website tĩnh trong `dist`. Netlify đọc cấu hình ở `netlify.toml`. Ứng dụng dùng đường dẫn theo hash nên có thể mở trực tiếp một bài giảng.
 
 Repo có mã nguồn, ảnh trang đã xử lý, chỉ mục, lời giảng, kịch bản và công cụ biên tập. Trình phát dùng [bộ video media-v1](https://github.com/KietIT/Kien-thuc-AI/releases/tag/media-v1) khi không có bộ MP4 cục bộ. Để chạy ngoại tuyến, đặt các tệp `pilot-XX-YY.mp4` tại `public/pilot/XX-YY.mp4` và `lessons-XX-YY.mp4` tại `public/lessons/XX-YY.mp4`, rồi khởi động lại Vite. Các ảnh chụp nguyên màn hình trước khi cắt, bộ đệm OCR và môi trường biên tập trên máy cá nhân không nằm trong repo. Các bước tái tạo dữ liệu bên dưới chỉ áp dụng cho máy biên tập.
