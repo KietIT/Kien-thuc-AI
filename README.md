@@ -8,7 +8,17 @@ Khi có commit mới được push lên `main`, Netlify tự build bằng Node.j
 
 Clone [Kien-thuc-AI](https://github.com/KietIT/Kien-thuc-AI), dùng Node.js 24 và chạy `npm ci` rồi `npm run dev`. Dùng `npm run build` để tạo website tĩnh trong `dist`. Netlify đọc cấu hình ở `netlify.toml`. Ứng dụng dùng đường dẫn theo hash nên có thể mở trực tiếp một bài giảng.
 
-Repo có mã nguồn, ảnh trang đã xử lý, chỉ mục, lời giảng, kịch bản và công cụ biên tập. Trình phát dùng [bộ video media-v1](https://github.com/KietIT/Kien-thuc-AI/releases/tag/media-v1) khi không có bộ MP4 cục bộ. Để chạy ngoại tuyến, đặt các tệp `pilot-XX-YY.mp4` tại `public/pilot/XX-YY.mp4` và `lessons-XX-YY.mp4` tại `public/lessons/XX-YY.mp4`, rồi khởi động lại Vite. Các ảnh chụp nguyên màn hình trước khi cắt, bộ đệm OCR và môi trường biên tập trên máy cá nhân không nằm trong repo. Các bước tái tạo dữ liệu bên dưới chỉ áp dụng cho máy biên tập.
+Repo có mã nguồn, ảnh trang đã xử lý, chỉ mục, lời giảng, kịch bản và công cụ biên tập. Trình phát dùng [GitHub Releases](https://github.com/KietIT/Kien-thuc-AI/releases) khi không có bộ MP4 cục bộ. Để chạy ngoại tuyến, đặt các tệp theo quy ước bên dưới rồi khởi động lại Vite. Các ảnh chụp nguyên màn hình trước khi cắt, bộ đệm OCR và môi trường biên tập trên máy cá nhân không nằm trong repo. Các bước tái tạo dữ liệu bên dưới chỉ áp dụng cho máy biên tập.
+
+### Thêm hoặc thay video trên máy biên tập
+
+1. Làm việc trên `main`. Lưu MP4 hoàn chỉnh vào `public/pilot/16-02.mp4` cho Học chi tiết hoặc `public/lessons/16-02.mp4` cho Ôn nhanh. Thay `16-02` bằng ID có trong `public/library.json`. Mỗi phiên bản có một tệp cho mỗi trang.
+2. Nếu thêm trang mới hoặc đổi lời giảng, commit dữ liệu trang, ảnh và JSON lời giảng cùng tên tương ứng. MP4 được bỏ qua bởi Git. Khi chỉ đổi MP4 thì bỏ qua bước commit.
+3. Chạy `git push origin main`. Hook `pre-push` trên máy biên tập tải video mới hoặc thay đổi lên GitHub Releases công khai, kể cả khi Git báo `Everything up-to-date`. Sau khi kiểm tra kích thước và SHA-256, hook cập nhật [chỉ mục video](https://github.com/KietIT/Kien-thuc-AI/blob/media-index/videos.json) bằng một commit riêng trên nhánh `media-index`. Website đọc chỉ mục khi mở tab Video. Mở lại tab sau khoảng 30 giây nếu còn thấy bản cũ. Thay MP4 không tự tạo lời giảng hay thay đổi các mốc trong JSON.
+
+Hook chạy trước khi Git gửi commit. Nếu đồng bộ lỗi, sửa lỗi được báo rồi push lại. Tệp đã xác minh được tái sử dụng. Xóa tệp cục bộ không xóa bản công khai. Bản gốc nằm trong `media-v1`, các bản cập nhật dùng URL có mã SHA-256 trong `media-v2` trở đi. Netlify tiếp tục build khi `main` có commit mới.
+
+Trên máy biên tập mới, cài Node.js 24, Git và [GitHub CLI](https://cli.github.com/), đăng nhập bằng `gh auth login` với quyền ghi repo rồi chạy `npm run media:install` một lần trong bản clone. Chỉ bật hook trên máy có video sẵn sàng công khai. Chạy `npm run media:check` để đối chiếu MP4 với chỉ mục mà không tải lên. Dùng lệnh này thay cho `git push --dry-run` vì Git vẫn có thể gọi hook khi chạy thử. `git push --no-verify` sẽ bỏ qua hook. Dùng `npm run media:test` để chạy kiểm thử mô phỏng.
 
 ## Mở website
 

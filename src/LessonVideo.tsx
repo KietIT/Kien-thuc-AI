@@ -18,34 +18,95 @@ function time(t: number) {
 }
 
 type LessonProps = { id: string; title: string };
+type Asset = [release: number, digest: string, seconds: number];
+type VideoIndex = Record<string, Asset | undefined>;
+const remote = import.meta.env.ATLAS_REMOTE_MEDIA;
+
+async function loadIndex(): Promise<VideoIndex> {
+  const response = await fetch(
+    "https://raw.githubusercontent.com/KietIT/Kien-thuc-AI/media-index/videos.json?v=" +
+      Math.floor(Date.now() / 30000),
+    { signal: AbortSignal.timeout(5000) },
+  );
+  if (!response.ok) throw Error("Video index unavailable");
+  const index: VideoIndex = await response.json();
+  for (const row of Object.values(index)) {
+    if (
+      !Array.isArray(row) ||
+      !Number.isSafeInteger(row[0]) ||
+      row[0] < 1 ||
+      !/^[a-f0-9]{64}$/.test(row[1]) ||
+      !Number.isFinite(row[2]) ||
+      row[2] <= 0
+    )
+      throw Error("Invalid video index");
+  }
+  return index;
+}
+
+let lastIndex: VideoIndex = {};
 
 export function LessonVideo({ id, title }: LessonProps) {
   const [short, setShort] = useState(false);
+  const [index, setIndex] = useState<VideoIndex | null>(remote ? null : {});
+  useEffect(() => {
+    if (!remote) return;
+    let active = true;
+    loadIndex()
+      .then((data) => {
+        if (active) {
+          lastIndex = data;
+          setIndex(data);
+        }
+      })
+      .catch(() => {
+        if (active) setIndex(lastIndex);
+      });
+    return () => {
+      active = false;
+    };
+  }, [id]);
+  if (!index) return <p role="status">Đang tải video…</p>;
   const lengths = (durations as Record<string, number[]>)[id];
-  const hasPilot = Boolean(lengths);
-  const pilot = hasPilot && !short;
+  const detailed = index["pilot-" + id];
+  const quick = index["lessons-" + id];
+  const hasPilot = Boolean(lengths || detailed);
+  const both = hasPilot && Boolean(lengths || quick);
+  const pilot = hasPilot && (!both || !short);
+  const asset = pilot ? detailed : quick;
   return (
     <>
-      {hasPilot && (
+      {both && (
         <div
           className="lessonVersions"
           role="group"
           aria-label="Phiên bản bài giảng"
         >
           <button aria-pressed={pilot} onClick={() => setShort(false)}>
-            Học chi tiết · {time(lengths[0])}
+            Học chi tiết · {time(detailed?.[2] ?? lengths[0])}
           </button>
           <button aria-pressed={!pilot} onClick={() => setShort(true)}>
-            Ôn nhanh · {time(lengths[1])}
+            Ôn nhanh · {time(quick?.[2] ?? lengths[1])}
           </button>
         </div>
       )}
-      <Player key={id + String(pilot)} id={id} title={title} pilot={pilot} />
+      <Player
+        key={id + String(pilot) + asset?.[1]}
+        id={id}
+        title={title}
+        pilot={pilot}
+        asset={asset}
+      />
     </>
   );
 }
 
-function Player({ id, title, pilot }: LessonProps & { pilot: boolean }) {
+function Player({
+  id,
+  title,
+  pilot,
+  asset,
+}: LessonProps & { pilot: boolean; asset?: Asset }) {
   const player = useRef<HTMLVideoElement>(null);
   const [cues, setCues] = useState<Cue[]>([]);
   const [current, update] = useState(0);
@@ -53,11 +114,18 @@ function Player({ id, title, pilot }: LessonProps & { pilot: boolean }) {
   const [missing, report] = useState(false);
   const [speed, setSpeed] = useState(1);
   const source = (pilot ? "/pilot/" : "/lessons/") + id;
-  const videoUrl = import.meta.env.ATLAS_REMOTE_MEDIA
-    ? "https://github.com/KietIT/Kien-thuc-AI/releases/download/media-v1/" +
-      (pilot ? "pilot-" : "lessons-") + id + ".mp4"
+  const version = asset?.[0] ?? 1;
+  const suffix = version === 1 ? "" : "-" + asset?.[1];
+  const videoUrl = remote
+    ? "https://github.com/KietIT/Kien-thuc-AI/releases/download/media-v" +
+      version +
+      "/" +
+      (pilot ? "pilot-" : "lessons-") +
+      id +
+      suffix +
+      ".mp4"
     : source + ".mp4";
-  const key = (pilot ? "atlas:pilot:" : "atlas:seminar:") + id;
+  const key = (pilot ? "atlas:pilot:" : "atlas:seminar:") + id + suffix;
   useEffect(() => {
     const ctrl = new AbortController();
     fetch(source + ".json", { signal: ctrl.signal })
