@@ -1,0 +1,36 @@
+1. AI là gì?
+Trí tuệ nhân tạo (AI) là khả năng của máy móc thực hiện các tác vụ thường đòi hỏi trí tuệ con người như học tập, lập luận, giải quyết vấn đề, hiểu ngôn ngữ và ra quyết định.
+2. AI, ML và Deep Learning
+Trí tuệ nhân tạo — Lĩnh vực rộng giúp máy móc thông minh.
+Machine Learning — Tập con của AI, học từ dữ liệu mà không cần lập trình cụ thể.
+Deep Learning — Tập con của ML, dùng neural networks để học từ dữ liệu lớn.
+3. Các loại AI
+Theo khả năng
+• Narrow AI — Tập trung vào các tác vụ cụ thể (VD: chatbot, hệ thống gợi ý).
+• General AI — Trí thông minh ngang con người (vẫn là mục tiêu nghiên cứu).
+• Superintelligent AI — Thông minh hơn con người (khái niệm tương lai).
+Theo chức năng
+• Reactive Machines — Không có bộ nhớ, chỉ phản ứng với đầu vào hiện tại.
+• Limited Memory — Dùng dữ liệu/kinh nghiệm trong quá khứ (VD: xe tự lái).
+• Theory of Mind — Hiểu cảm xúc con người (vẫn đang nghiên cứu).
+• Self-Aware AI — Có nhận thức về chính mình (khái niệm tương lai).
+4. Ứng dụng của AI
+• Natural Language Processing — Chatbot, dịch thuật, tóm tắt văn bản.
+• Computer Vision — Nhận dạng hình ảnh, phát hiện đối tượng.
+• Hệ thống gợi ý — Gợi ý sản phẩm, phim, nội dung.
+• Hệ thống tự hành — Xe tự lái, drone, robot.
+• Y tế — Chẩn đoán bệnh, phân tích ảnh y tế.
+• Tự động hóa doanh nghiệp — Tự động hóa quy trình, phát hiện gian lận, phân tích dự đoán.
+5. Vòng đời của AI
+Xác định vấn đề → Thu thập & chuẩn bị dữ liệu → Phát triển mô hình → Đánh giá & kiểm thử → Triển khai → Giám sát & cải tiến.
+• Xác định bài toán kinh doanh và tiêu chí thành công.
+• Thu thập, làm sạch và chuẩn bị dữ liệu để huấn luyện.
+• Chọn thuật toán và huấn luyện mô hình.
+• Đo lường hiệu suất và kiểm chứng mô hình.
+• Tích hợp vào hệ thống hoặc ứng dụng thực tế.
+• Theo dõi hiệu suất, phát hiện drift và cải tiến theo thời gian.
+6. Tổng kết
+AI giúp máy móc thực hiện các tác vụ giống con người.
+ML và Deep Learning là các tập con của AI.
+AI có phạm vi ứng dụng rất rộng trong thực tế.
+Vòng đời AI giúp xây dựng và triển khai giải pháp AI hiệu quả.

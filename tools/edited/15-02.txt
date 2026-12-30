@@ -1,0 +1,45 @@
+1. RAG là gì?
+RAG (Retrieval Augmented Generation) là kỹ thuật kết hợp việc truy xuất thông tin với các mô hình ngôn ngữ lớn (LLM).
+Thay vì chỉ dựa vào kiến thức nội tại của mô hình, RAG truy xuất thông tin liên quan từ các nguồn bên ngoài (tài liệu, cơ sở dữ liệu, v.v.) và dùng làm ngữ cảnh để tạo câu trả lời.
+Giúp mô hình đưa ra câu trả lời chính xác, cập nhật và có căn cứ hơn.
+2. Tại sao cần RAG?
+• Cung cấp thông tin mới và cập nhật.
+• Sử dụng dữ liệu riêng tư hoặc dữ liệu chuyên ngành.
+• Giảm hallucination nhờ bám sát dữ liệu thực.
+• Cung cấp trích dẫn và nguồn tham khảo.
+• Không cần fine-tuning mô hình.
+• Làm việc được với dữ liệu lớn, thay đổi thường xuyên.
+• Tiết kiệm chi phí hơn so với fine-tuning liên tục.
+• Hữu ích cho ứng dụng thực tế như tài liệu nội bộ, tài liệu sản phẩm, nghiên cứu, hỗ trợ khách hàng, v.v.
+3. Hạn chế của LLM (khi không có RAG)
+• Kiến thức bị giới hạn ở thời điểm cắt dữ liệu huấn luyện.
+• Có thể tạo thông tin sai hoặc đã lỗi thời.
+• Có thể hallucinate và đưa ra câu trả lời sai.
+• Không truy cập được dữ liệu riêng tư hoặc kiến thức chuyên ngành của bạn.
+• Không thể cung cấp nguồn tham khảo.
+• Khó xử lý thông tin thời gian thực hoặc thay đổi nhanh.
+4. RAG vs Fine Tuning
+RAG dùng dữ liệu bên ngoài tại thời điểm suy luận. Cập nhật dữ liệu dễ (chỉ cần thêm tài liệu mới), chi phí thấp hơn (không tốn chi phí huấn luyện), hữu ích cho dữ liệu động, chuyên ngành, hỏi đáp, có thể cung cấp nguồn, tính linh hoạt cao.
+Fine Tuning cập nhật trọng số mô hình bằng dữ liệu mới. Cần huấn luyện lại khi cập nhật. Độ mới phụ thuộc lần huấn luyện. Phù hợp với tác vụ cụ thể, văn phong, thích nghi miền. Không cung cấp trích dẫn từ kiến thức nội tại của mô hình.
+5. Khi nào nên dùng RAG?
+• Bạn cần dùng dữ liệu riêng tư hoặc chuyên ngành của mình.
+• Thông tin thay đổi thường xuyên.
+• Bạn muốn có trích dẫn và nguồn tham khảo.
+• Bạn cần câu trả lời chính xác, đúng sự thật.
+• Bạn không muốn fine-tuning mô hình.
+Ví dụ: chatbot, tìm kiếm tài liệu, trợ lý nghiên cứu, cơ sở tri thức doanh nghiệp, v.v.
+6. Kiến trúc RAG cơ bản
+Câu hỏi người dùng → Retriever (tìm tài liệu tương tự) → Tài liệu liên quan → Context (Prompt + Tài liệu) → LLM (tạo phản hồi) → Câu trả lời cuối cùng (kèm nguồn).
+7. Pipeline RAG tổng quan hoàn chỉnh
+Dữ liệu → Chunking → Embeddings → Vector DB → Retrieval → Prompt → LLM → Phản hồi.
+8. Ví dụ
+Các tính năng chính của một cơ sở dữ liệu phân tán là gì?
+Tài liệu được truy xuất (knowledge base) gồm tổng quan về cơ sở dữ liệu phân tán, các tính năng chính và các trường hợp sử dụng.
+Câu trả lời được tạo (dùng RAG)
+Cơ sở dữ liệu phân tán là hệ thống lưu trữ dữ liệu trên nhiều nút. Các tính năng chính gồm khả năng mở rộng, tính sẵn sàng cao, chịu lỗi và nhân bản dữ liệu. Nó thường được dùng trong ứng dụng thời gian thực và hệ thống đa nút.
+Nguồn trong ví dụ: distributed-db-overview.pdf, features-and-architecture.pdf, use-cases.pdf.
+9. Lợi ích và hạn chế
+Lợi ích — Câu trả lời chính xác, đúng sự thật hơn. Dùng dữ liệu mới nhất và chuyên ngành. Cung cấp trích dẫn và nguồn tham khảo. Giảm chi phí huấn luyện lại. Không cần fine-tuning. Dễ cập nhật với dữ liệu mới.
+Hạn chế — Phụ thuộc vào chất lượng tài liệu được truy xuất. Vẫn có thể hallucinate nếu context không liên quan. Cần chiến lược chunking và retrieval tốt. Có thể gặp khó với câu hỏi suy luận phức tạp. Tăng độ trễ do bước retrieval.
+10. Điểm cần nhớ
+RAG kết hợp retrieval và generation. Dùng kiến thức bên ngoài để trả lời tốt hơn. Hữu ích cho ứng dụng thực tế và chuyên ngành. Cung cấp trích dẫn và giảm hallucination. Linh hoạt và tiết kiệm chi phí hơn fine-tuning.

@@ -1,0 +1,84 @@
+1603 !1 @1704 tree depth uniform grid local cost @1707 plan colors
+1604 @1709 facts premise @1710 rules @1711 plan colors !1
+1605 !2 mltypes @1703 reward split !8 mse logit gini !9 !10
+1606 !2 mltypes mse logit threshold gini forest knn svm km !10
+1607 !2 neuron !3 chain back partial epoch split !9
+1608 !3 neuron filters @1610 iou back epoch split !8 !11
+1610 !6 filters @1608 neuron iou threshold !7 split !10
+1611 @1703 reward qlearn @1712 plan local minimax !4 !5
+1618 !8 split mse logit threshold !9 !10 !7 !11
+1619 !8 split epoch !9 !10 !11
+1702 !1 !2 !3 !4 !5 !6 !7 @1618 !12
+1703 !1 !4 !5 plan local reward qlearn @1713 colors
+1704 @1603 tree depth uniform cost grid local plan
+1705 @1704 tree depth uniform grid @1706 cost
+1706 @1704 local grid cost uniform depth @1707 plan
+1707 @1706 grid uniform cost local colors @1712 plan
+1708 @1703 minimax depth tree local grid reward qlearn
+1709 @1604 facts premise +quant rules @1714 colors plan
+1710 @1709 facts premise +quant @1711 rules colors @1714
+1711 @1710 premise +quant facts rules @1714 plan colors
+1712 @1703 facts rules plan @1713 colors local uniform
+1713 plan colors @1704 depth local premise rules
+1714 @1709 facts @1710 premise rules @1711 plan !1
+1715 !2 mltypes split logit gini km reward !8 !10
+2002 !2 mse @0611 slope partial back !3 split !8
+2003 !2 logit @1607 neuron back threshold !9 !10 split
+2004 !2 gini @2005 forest split threshold !8 !10
+2005 !2 @2004 gini forest split mltypes threshold !10
+2006 @0604 dot scale knn @2008 km mltypes split !10
+2007 !2 @0604 dot svm logit threshold split !10
+2008 @0604 dot scale km @2006 knn mltypes split
+0502 @0503 limit +epsilon slope @0505 chain extreme integrate
+0503 limit +epsilon @0504 slope @0512 tail integrate
+0504 @0503 limit +epsilon slope @0505 chain extreme partial
+0505 limit slope @0506 chain extreme @0507 back
+0506 @0505 slope chain parts partial back !3
+0507 slope extreme @0613 partial back mse !3
+0508 @0505 slope chain partial field back !3
+0509 @0505 slope integrate @0510 parts double tail
+0510 @0509 integrate chain parts @0511 tail double
+0511 @0509 integrate parts double polar @0512 tail
+0512 @0509 integrate parts limit tail +beta @0709 arrival
+0513 @0511 integrate double +volume polar @0514 field
+0514 @0513 double +volume polar matrix field integrate
+0515 @0505 slope chain @0509 integrate parts ode
+0516 @0604 dot partial field double polar @0514
+0602 @0603 matrix dot @0611 slope mse back !3
+0603 @0604 dot matrix solve @0614 rotate neuron !3
+0604 dot @0605 matrix @2006 knn svm neuron !3
+0605 @0604 dot matrix solve rotate filters !3
+0606 @0605 matrix solve dot @0614 rotate mse
+0607 +sets dice +simplex @0707 coins @0708 bayes arrival threshold
+0608 @0706 dice bayes @0708 coins threshold !7 !10
+0609 @0709 dice coins arrival stats cov @0710
+0610 @0703 scale stats cov coins @2111 rotate
+0611 @0503 limit slope chain integrate partial back
+0612 @0508 slope partial chain back epoch !3
+0613 extreme slope partial back epoch !3 mse split
+0614 @0603 dot matrix cov rotate scale split
+0615 matrix dot bayes stats partial mse back rotate !3
+0702 scale stats dice coins bayes cov !7
+0703 scale @0704 stats cov @0705 coins knn
+0704 @0703 scale stats @2111 cov coins arrival
+0705 @0704 scale stats cov @0709 coins arrival
+0706 +sets dice +simplex @0707 coins bayes @0709 arrival
+0707 @0706 +sets dice +simplex coins @0708 bayes threshold !7
+0708 @0707 dice bayes @0608 threshold !7 !10
+0709 @0706 dice coins stats @0710 arrival cov
+0710 @0709 coins arrival stats @0512 tail bayes
+2102 !2 mltypes @0605 matrix mse slope back !3
+2103 @0604 dot solve matrix filters @2115 rotate
+2104 dot @0605 matrix knn @2007 svm neuron
+2105 @2104 dot matrix solve neuron filters !3
+2106 @2105 matrix solve dot @2002 mse back
+2107 @0706 +sets dice +simplex coins @0707 bayes arrival !7
+2108 dice @0707 bayes @0708 !7 threshold !10
+2109 @0704 stats scale cov @0709 coins rotate
+2110 @0709 coins arrival @0710 stats dice tail
+2111 @0704 stats scale cov @2115 rotate mse
+2112 @0503 limit slope chain extreme integrate @0508
+2113 @0508 partial slope chain !3 back neuron
+2114 @2113 partial extreme back epoch mse split !3
+2115 @2111 cov dot matrix rotate scale split
+2116 stats cov @0605 matrix bayes partial back rotate !3

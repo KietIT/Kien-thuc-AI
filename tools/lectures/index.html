@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Atlas · Bài giảng</title>
+  </head>
+  <body>
+    <script type="module">
+      import { ExplainerStage } from "/core/runtime/stage.js";
+      import { draw, frames } from "./scene.mjs";
+      let stage;
+      window.prepare = async ({ lesson, url, extras = {} }) => {
+        const image = new Image();
+        image.src = url;
+        await image.decode();
+        lesson.images = {};
+        for (const [id, src] of Object.entries(extras)) {
+          const extra = new Image();
+          extra.src = src;
+          await extra.decode();
+          lesson.images[id] = extra;
+        }
+        if (!stage)
+          stage = new ExplainerStage({
+            duration: lesson.duration,
+            capture: true,
+          });
+        stage.meta.duration = lesson.duration;
+        window.DUR = lesson.duration;
+        const shots = frames(lesson);
+        stage.start((t) => draw(stage, lesson, image, shots, t));
+        return shots.map((s) => s.start);
+      };
+      if (!location.search.includes("batch")) {
+        const lesson = await fetch("sample.json").then((r) => r.json());
+        await window.prepare({ lesson, url: "sample.png" });
+      }
+    </script>
+  </body>
+</html>

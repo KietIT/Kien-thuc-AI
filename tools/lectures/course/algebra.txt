@@ -1,0 +1,47 @@
+dot|Đo độ dài rồi so hướng|u = (3, 4) → ‖u‖ = 5~Xem hai tọa độ như hai cạnh góc vuông. Bình phương ba và bốn được chín và mười sáu. Cộng lại rồi lấy căn được năm. Chia từng tọa độ cho năm, ta có vector đơn vị cùng hướng. Thử bình phương hai thành phần mới, tổng bằng một.|v = (4, −3) → u · v = 0~Nhân ba với bốn rồi cộng bốn nhân âm ba. Hai phần triệt tiêu. Cả hai vector đều khác không nên ta kết luận vuông góc. Tích vô hướng là một số, đừng ghi đáp án thành cặp mười hai và âm mười hai.|w = (6, 8) → cos = 1~Vector mới dài mười. Tích với vector đầu là năm mươi, chia cho năm nhân mười được một. Hai điểm cách nhau năm đơn vị nhưng cùng hướng. Nếu vector là toàn số không, mẫu số bằng không và cô sin không xác định.
+matrix|Từ một ô tới cả lô|X = [1, 2] / [3, 4]~Hai sinh viên, mỗi người có điểm của hai bài tập. Hàng là sinh viên, cột là bài. Bài đầu hệ số một, bài sau hệ số ba. Muốn tính tổng có trọng số cho mỗi người, viết hai hệ số thành một cột.|Xw = [7, 15]ᵀ~Hàng đầu cho một nhân một cộng hai nhân ba bằng bảy. Hàng sau cho ba cộng bốn nhân ba bằng mười lăm. Nếu muốn trung bình có trọng số, chia cả hai kết quả cho tổng hệ số bằng bốn.|(2 × 2) · (2 × 1) → (2 × 1)~Ghép thêm một cột trọng số là ta thử được hai cách chấm cùng lúc. Chuyển vị dữ liệu sẽ đổi vai trò sinh viên và bài. Vì ma trận đầu vuông nên lỗi đó có thể vẫn chạy được. Hãy đối chiếu bằng phép tính tay hàng đầu.
+solve|Tự khử một hệ hai ẩn|x + y = 10 • 2x + y = 16~Giả sử hai loại vé có giá x và y. Một vé mỗi loại tốn mười, mua thêm một vé loại đầu thì tổng thành mười sáu. Viết mỗi phương trình thành một hàng gồm hai hệ số và tổng tiền.|Hàng 2 − hàng 1 → x = 6~Hệ số y ở hai hàng bằng nhau, nên phép trừ loại y. Thế sáu vào hàng đầu, y bằng bốn. Kiểm tra hàng sau, hai lần sáu cộng bốn bằng mười sáu. Hai phương trình cung cấp hai thông tin độc lập.|Nếu 2x + 2y = 20 hoặc 21?~Thay hàng hai bằng gấp đôi hàng một thì khử xong chỉ còn không bằng không, còn một ẩn tự do. Đổi vế phải thành hai mươi mốt thì không bằng một, mâu thuẫn. Ma trận suy biến chưa đủ để kết luận vô nghiệm.
+rotate|Cách đọc một vector riêng|A = [2, 1] / [1, 2]~Nhân ma trận này với cột một một. Hàng trên cho ba, hàng dưới cũng cho ba. Kết quả chính là ba lần vector ban đầu. Ta tìm được một hướng riêng và trị riêng ba.|(1, −1) → (1, −1)~Thử tiếp một và âm một. Kết quả không đổi nên trị riêng thứ hai là một. Hai hướng vuông góc vì tích vô hướng bằng không. Muốn dùng làm trục đơn vị, chia từng vector cho căn hai.|PCA • 3 / (3 + 1) = 75%~Nếu đây là ma trận hiệp phương sai, hướng đầu giữ ba phần tư tổng phương sai. Dữ liệu phải được trừ trung bình trước khi chiếu. Tỷ lệ này mô tả độ biến thiên được giữ, không hứa mô hình phân loại đúng bảy mươi lăm phần trăm.
+cov|Hai biến đi cùng nhau ra sao?|X = 1, 2, 3 • Y = 2, 4, 6~Trung bình hai cột là hai và bốn. Trừ trung bình, ta có các độ lệch âm một, không, một và âm hai, không, hai. Nhân từng cặp cùng hàng được hai, không, hai.|Hiệp phương sai mẫu = 4 / 2 = 2~Tổng tích là bốn. Với ba quan sát, chia cho ba trừ một để có ước lượng mẫu hiệu chỉnh. Độ lệch chuẩn mẫu của hai cột lần lượt là một và hai. Chia hai cho tích hai độ lệch chuẩn được tương quan một.|Y mới = 1, 0, 1 → r = 0~Thay cột sau bằng bình phương độ lệch của cột trước. Hai phía trái phải đối xứng nên tích lệch cộng lại bằng không. Quan hệ hoàn toàn xác định nhưng cong. Vì thế tương quan tuyến tính bằng không chưa cho phép kết luận độc lập.
+scale|Đọc một bảng dữ liệu sinh viên|Mã 101, 102, 103~Ba mã sinh viên viết bằng số nhưng cộng rồi chia ba không cho biết sinh viên điển hình. Mã chỉ dùng nhận diện. Với xếp loại khá và giỏi thì ta còn so thứ tự, nhưng chưa biết khoảng cách giữa hai mức.|Số môn, thời gian, nhiệt độ~Số môn là số đếm rời rạc, thời gian học có thể chia nhỏ liên tục. Bốn giờ dài gấp đôi hai giờ vì mốc không mang nghĩa không có thời lượng. Hai mươi độ C thì không thể suy ra nóng gấp đôi mười độ C.|Chọn cách biểu diễn~Đếm số người theo ngành thì vẽ các cột tách rời. Với thời lượng học, gom các khoảng liền nhau để xem phân bố. Muốn xem học lâu hơn có đi cùng điểm cao hơn, đặt mỗi sinh viên thành một điểm trên hai trục.
+stats|Một ngoại lệ kéo trung bình|Chi tiêu 2, 3, 3, 4, 18~Đơn vị là trăm nghìn đồng. Tổng ba mươi chia năm bằng sáu. Dãy đã sắp có phần tử giữa bằng ba, ba cũng xuất hiện nhiều nhất. Nếu nói một người điển hình chi sáu, có tới bốn người thực ra chi thấp hơn mức đó.|Đổi 18 thành 48~Tổng mới là sáu mươi, trung bình lên mười hai trong khi trung vị vẫn là ba. Trên biểu đồ, phần đuôi kéo về bên phải. Kiểm tra giao dịch lớn trước khi loại, vì nó có thể là giao dịch hợp lệ.|Dữ liệu 2, 3, 4 → độ lệch chuẩn mẫu = 1~Thu nhỏ ví dụ còn ba số. Lấy từng số trừ ba rồi bình phương, tổng bằng hai. Chia cho hai theo công thức mẫu hiệu chỉnh rồi lấy căn được một. Độ lệch chuẩn cùng đơn vị với dữ liệu, phương sai thì không.
+dice|Đếm biến cố trên sáu mặt|A = {2, 4, 6} • B = {4, 5, 6}~Gieo một xúc xắc cân bằng. A là chẵn, B là lớn hơn ba. Mỗi nhóm có ba trong sáu kết quả. Gạch chân bốn và sáu, hai số ấy thuộc cả hai nhóm.|P(A ∪ B) = (3 + 3 − 2) / 6~Hợp chỉ gồm hai, bốn, năm, sáu. Nếu cộng hai xác suất trực tiếp sẽ ra một vì phần giao bị đếm hai lần. Trừ phần giao được hai phần ba. Biến cố bù còn một và ba.|P(A khi B) = 2 / 3~Biết B xảy ra thì không gian đang xét chỉ còn bốn, năm và sáu. Hai trong ba là chẵn. Tỷ lệ mới khác một nửa, nên A và B phụ thuộc. Muốn nhân trực tiếp hai xác suất biên phải kiểm tra tính độc lập.
+bayes|Tin báo đúng đến đâu?|1.000 sản phẩm → 20 lỗi~Máy phát hiện đúng chín mươi phần trăm sản phẩm lỗi. Có phải chín mươi phần trăm sản phẩm bị báo đều lỗi không? Hãy xét một nghìn sản phẩm với hai phần trăm bị lỗi. Có hai mươi món lỗi và chín trăm tám mươi món tốt.|20 × 90% = 18 báo đúng~Trong hai mươi món lỗi máy phát hiện mười tám, bỏ sót hai. Đó là xác suất báo khi đã biết món bị lỗi. Nhưng câu hỏi ban đầu yêu cầu chiều điều kiện ngược lại.|980 × 5% = 49 báo nhầm~Giả sử năm phần trăm món tốt cũng bị báo. Vì số món tốt rất nhiều nên có tới bốn mươi chín báo nhầm, nhiều hơn cả số báo đúng. Đây là tác động của tỷ lệ nền.|18 / (18 + 49) ≈ 26,9%~Khoanh tất cả sáu mươi bảy món bị báo. Chỉ mười tám món thật sự lỗi. Đó là xác suất sau khi có bằng chứng. Viết theo Bayes, tử số là xác suất lỗi nhân xác suất báo khi lỗi, mẫu số cộng xác suất báo từ cả hai nhóm.
+coins|Từ phép thử tới phân phối|NN, NS, SN, SS~Tung hai lần đồng xu cân bằng độc lập. Có bốn chuỗi đồng khả năng. Gọi biến ngẫu nhiên là số mặt ngửa. Hai chuỗi ở giữa cho cùng giá trị một dù thứ tự khác nhau.|P(0) = ¼ • P(1) = ½ • P(2) = ¼~Ba giá trị không đồng xác suất. Cộng xác suất ở không và một được ba phần tư, chính là xác suất không vượt một. Kỳ vọng bằng không nhân một phần tư cộng một nhân một nửa cộng hai nhân một phần tư, bằng một.|Var(X) = ½~Lấy bình phương độ lệch từng giá trị so với một, ta được một, không, một. Tính trung bình có trọng số được một nửa. Một lượt thử thành bại là Bernoulli, tổng hai lần cùng xác suất độc lập cho nhị thức.
+arrival|Khách đến quầy trong một giờ|Trung bình 6 lượt mỗi giờ~Giả sử tốc độ ổn định và số lượt ở các khoảng rời nhau độc lập theo quá trình Poisson đồng nhất. Đổi về mười phút, số lượt kỳ vọng là một. Kỳ vọng một không có nghĩa cứ đúng mười phút có một người.|Không ai đến • e⁻¹ ≈ 0,368~Áp công thức Poisson cho số lượt bằng không với trung bình một. Xác suất không có ai khoảng ba mươi bảy phần trăm. Ít nhất một người là biến cố bù nên khoảng sáu mươi ba phần trăm.|Đợi hơn 10 phút~Chưa thấy ai trong mười phút cũng chính là thời gian chờ người đầu vượt mười phút. Cùng xác suất vừa tính nhưng một biến đếm lượt, một biến đo thời gian. Nếu khách dồn vào lúc tan học thì phải kiểm tra lại giả định tốc độ ổn định.
+0602 matrix:2 mse:3 back
+0603 matrix:2 dot solve
+0604 dot:3 neuron knn
+0605 matrix:3 solve:4 rotate
+0606 solve:2 matrix @2106
+0607 dice:2 coins @0707
+0608 bayes:2 dice:3 threshold
+0609 coins:2 arrival stats
+0610 stats:2 cov scale
+0612 neuron:2 back @0516
+0613 back:2 epoch split
+0614 rotate:1 cov matrix
+0615 matrix:2 bayes:3 back rotate
+2102 mltypes:1 matrix:2 back
+2103 dot:2 matrix filters
+2104 dot:2 knn @0604
+2105 matrix:2 neuron solve
+2106 solve:1 @0605 matrix
+2107 dice:2 coins @0706
+2108 bayes:2 @0708 threshold
+2109 stats:2 scale cov
+2110 arrival:2 coins @0709
+2111 cov:2 stats rotate
+2113 back:2 neuron @0612
+2114 back:3 epoch @0613
+2115 cov:2 rotate split
+2116 stats:2 cov:3 bayes back
+0702 scale:2 stats bayes
+0703 scale:2 stats @0705
+0704 stats:2 cov @2109
+0705 scale:2 stats cov
+0706 dice:2 coins @0607
+0707 dice:2 bayes @0608
+0708 bayes:2 threshold @2108
+0709 coins:2 arrival @0610
+0710 coins:1 arrival:3 stats

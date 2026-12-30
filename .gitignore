@@ -1,0 +1,18 @@
+node_modules/
+.ocr/
+dist/
+__pycache__/
+.vite/
+.netlify/
+.env
+.env.*
+!.env.example
+*.log
+*.pyc
+/AI-Atlas-source.zip
+/public/lessons/*.mp4
+/public/pilot/*.mp4
+# Original screen captures are local OCR inputs, not web assets.
+/*/Q*.png
+/*/*.jpg
+/*/Nội dung.txt

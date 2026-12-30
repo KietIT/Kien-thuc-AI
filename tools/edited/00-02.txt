@@ -1,0 +1,64 @@
+1. Generative AI là gì?
+• Generative AI là các mô hình AI có thể tạo ra nội dung mới và nguyên bản như text, ảnh, audio, code, video,…
+• Nó học các pattern ẩn trong phân phối dữ liệu và sinh ra dữ liệu mới nhưng tương tự.
+• Ví dụ: ChatGPT (text), DALL-E (ảnh), Stable Diffusion (ảnh), GitHub Copilot (code), Sora (video).
+2. Generative AI hoạt động như thế nào?
+• Học các pattern từ lượng dữ liệu lớn.
+• Mô hình ước lượng phân phối xác suất của dữ liệu.
+• Ở giai đoạn inference, nó lấy mẫu (sample) từ phân phối này để tạo nội dung mới.
+Dữ liệu huấn luyện (text, ảnh, code) → Huấn luyện mô hình (học pattern) → Phân phối xác suất đã học P(x) → Sinh nội dung mới bằng sampling.
+3. Khác biệt giữa AI, ML, DL và Generative AI?
+• AI — Lĩnh vực rộng về việc làm cho máy móc thông minh. Rules + dữ liệu. Đầu ra là quyết định hoặc tự động hóa. Ví dụ: Expert systems.
+• Machine Learning — Tập con của AI, học từ dữ liệu để dự đoán. Ví dụ: Classification, Regression.
+• Deep Learning — Tập con của ML, dùng neural networks. Dữ liệu lớn và neural nets để dự đoán có độ chính xác cao. Ví dụ: CNN, RNN.
+• Generative AI — Trong bảng, GenAI được mô tả là tập con của DL, tạo nội dung mới từ dữ liệu lớn và generative models. Ví dụ: GPT, DALL-E, Stable Diffusion.
+4. Generative AI so với Traditional AI?
+Traditional AI phân tích, phân loại, dự đoán. Đầu ra là nhãn hoặc quyết định cố định. Thường theo từng tác vụ cụ thể. Ví dụ: phát hiện spam, phân loại ảnh.
+Generative AI tạo nội dung mới như text, ảnh, code. Học phân phối dữ liệu. Ví dụ: ChatGPT, DALL-E, Midjourney.
+5. Generative vs Discriminative models?
+• Discriminative models học P(y|x) và phân loại giữa các lớp có sẵn. Ví dụ: Logistic Regression, BERT cho classification.
+• Generative models học P(x) hoặc P(x,y) và có thể sinh dữ liệu mới giống với dữ liệu huấn luyện.
+6. Các loại mô hình Generative AI chính?
+• Transformer-based models (VD: GPT, LLaMA).
+• Diffusion models (VD: Stable Diffusion).
+• GANs (Generative Adversarial Networks).
+[Phần cuối cột trái bị cắt trong ảnh.]
+7. Large Language Model (LLM) là gì?
+LLM là một mô hình generative AI được huấn luyện trên lượng text khổng lồ để hiểu, sinh và phản hồi bằng ngôn ngữ tự nhiên.
+Dùng kiến trúc Transformer và self-attention. Học các pattern, ngữ cảnh, khả năng reasoning và kiến thức thế giới từ dữ liệu quy mô lớn.
+Ví dụ: GPT-4, LLaMA, Claude, Gemini.
+8. Ứng dụng thực tế của Generative AI?
+• Tạo nội dung (blog, marketing, mạng xã hội).
+• Sinh code (GitHub Copilot).
+• Tạo ảnh và video (DALL-E, Sora).
+• Chatbot và trợ lý ảo.
+• Thiết kế và sáng tạo (nghệ thuật, UI/UX, thiết kế sản phẩm).
+• Tổng hợp dữ liệu (để huấn luyện mô hình).
+• Giáo dục (học tập cá nhân hóa).
+• Y tế (khám phá thuốc, báo cáo y khoa).
+• Tự động hóa doanh nghiệp (email, báo cáo, tóm tắt).
+9. Generative AI vs AI chatbot?
+Generative AI là lĩnh vực rộng hơn với khả năng tạo text, ảnh, audio, code, video,… AI chatbot là ứng dụng cụ thể, chủ yếu là giao diện hội thoại dạng text. Ví dụ: ChatGPT, Gemini Chat, Claude Chat.
+10. Foundation model là gì?
+Một mô hình quy mô lớn được huấn luyện trên dữ liệu khổng lồ và đa dạng bằng self-supervised learning. Nó học các biểu diễn đa dạng và có thể được fine-tune cho nhiều tác vụ downstream.
+Ví dụ: GPT-4, LLaMA, BERT, CLIP, Stable Diffusion.
+11. Multimodal Generative AI là gì?
+Các mô hình có thể hiểu và sinh nhiều loại dữ liệu (text, ảnh, audio, video) cùng lúc. Ví dụ: GPT-4V (text + ảnh), Gemini (multimodal), DALL-E 3 (text sang ảnh), Sora (text sang video).
+12. Mô hình AI open-source vs proprietary?
+Open-source — Trọng số mô hình được công khai, có thể fine-tune và chỉnh sửa. Thường miễn phí. Ví dụ: LLaMA, Mistral, Stable Diffusion.
+Proprietary — Mã nguồn đóng, do công ty kiểm soát. Hạn chế hoặc không có quyền truy cập. Trả phí qua API. Ví dụ: GPT-4 (OpenAI), Claude (Anthropic), Gemini (Google).
+13. Hallucination trong Generative AI là gì?
+Khi model sinh ra thông tin sai, gây hiểu lầm hoặc bịa đặt nghe có vẻ hợp lý nhưng không đúng sự thật.
+Nguyên nhân: dữ liệu huấn luyện không đủ, overgeneralization, prompt mơ hồ, thiếu grounding với thế giới thực.
+14. Những hạn chế chính của Generative AI?
+• Hallucination và sai sót thực tế.
+• Bias trong dữ liệu huấn luyện.
+• Chi phí tính toán cao.
+• Thiếu thông tin real-time / cập nhật.
+• Khả năng reasoning còn hạn chế.
+• Không phải lúc nào cũng đáng tin cho các tác vụ quan trọng.
+• Vấn đề đạo đức và an toàn.
+• Vấn đề quyền riêng tư dữ liệu.
+15. Training vs Inference?
+Training: Model học các pattern từ dữ liệu lớn bằng tối ưu hóa (VD: gradient descent). Cần tài nguyên tính toán lớn. Chỉ thực hiện một lần.
+[Phần cuối cột phải bị cắt trong ảnh.]

@@ -1,0 +1,77 @@
+1302 objects members init bank inherit poly library
+1303 objects members init equal immutable library
+1304 init objects members immutable bank library
+1305 bank immutable init objects relations library
+1306 poly solid patterns factory relations library
+1307 inherit mro poly relations solid java
+1308 poly java inherit patterns factory solid
+1309 inherit mro java poly members solid
+1310 relations objects library inherit immutable patterns
+1311 members objects init equal factory java
+1312 equal objects immutable members @2210 poly
+1313 relations solid poly patterns factory library
+1314 solid inherit poly patterns bank factory
+1315 @1314 solid poly factory relations patterns
+1316 factory patterns solid poly init library
+1317 @1316 patterns poly factory event solid
+1318 relations library objects inherit poly patterns
+1319 bank immutable init library seat equal
+1320 @1319 immutable library bank event seat
+1321 library objects relations bank seat patterns
+1322 @1321 objects library seat immutable event
+1323 members bank poly objects init equal
+1324 @1323 inherit mro library patterns solid
+1401 objects bank inherit poly relations solid
+1402 objects members init equal immutable java
+1403 bank immutable objects init library seat
+1404 poly patterns java factory solid relations
+1405 inherit java mro poly solid objects
+1406 java poly inherit patterns factory solid
+1407 init inherit members objects immutable bank
+1408 relations objects library patterns inherit poly
+1409 relations immutable solid objects library patterns
+1410 solid immutable poly equal factory patterns
+1411 factory patterns solid poly event library
+1412 objects bank java poly inherit members init
+1413 init java members inherit mro objects equal
+1414 java relations poly inherit solid patterns mro
+1415 equal immutable members java bank objects init
+1416 inherit mro java poly factory patterns solid
+1417 java equal immutable bank members objects library
+1418 factory seat bank bucket patterns library solid
+1419 library pushmsg hot undo minimax patterns relations
+1420 patterns saga factory monitor event seat state
+1421 bank poly inherit members objects solid patterns
+1422 java relations immutable solid factory library equal
+1803 pyenv pyapi collections json modules functions files
+2202 pyenv modules input operators branch @2207
+2203 alias input collections strings members equal
+2204 operators input branch loops strings collections
+2205 branch input operators loops functions @2206
+2206 loops iter branch collections functions ring
+2207 functions modules loops decorator alias input
+2208 collections alias iter strings equal loops
+2209 strings input files collections iter branch
+2210 objects init members bank equal inherit
+2211 inherit bank poly relations mro solid
+2212 input files immutable init pyapi functions
+2213 files strings iter collections input modules
+2214 modules pyenv pyapi functions files decorator
+2215 decorator iter functions modules loops pyapi
+2216 iter loops collections functions strings decorator
+2217 alias +gil async pool parallel iter objects
+2218 +gil async parallel pool latency pyapi timeout
+2219 alias functions iter +gil async decorator pyapi collections
+2302 pyenv modules input @2203 functions branch
+2303 input alias collections strings operators equal
+2304 input operators strings branch functions files
+2305 branch loops input operators @2205 functions
+2306 loops operators iter branch collections functions
+2307 functions loops modules alias decorator @2207
+2308 strings files input collections branch iter
+2309 collections iter alias equal strings loops
+2310 iter collections functions loops decorator strings
+2311 decorator iter files objects modules async
+2312 pyenv modules matrix scale stats files
+2313 files strings modules pyapi collections async
+2314 modules branch files review functions pyenv ci

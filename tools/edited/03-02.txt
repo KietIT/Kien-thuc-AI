@@ -1,0 +1,43 @@
+1. Chọn tất cả bản ghi từ một bảng
+Lấy toàn bộ cột và dòng từ bảng employees.
+SELECT * FROM employees;
+2. Chọn các cột cụ thể
+Chỉ lấy các cột name và salary.
+SELECT name, salary FROM employees;
+3. Chọn giá trị duy nhất (DISTINCT)
+Lấy danh sách tên phòng ban không trùng nhau.
+SELECT DISTINCT dept FROM employees;
+4. Dùng mệnh đề WHERE
+Lấy nhân viên thuộc phòng IT.
+SELECT * FROM employees WHERE dept = 'IT';
+5. Dùng nhiều điều kiện (AND)
+Lấy nhân viên phòng IT có salary > 60000.
+SELECT * FROM employees WHERE dept = 'IT' AND salary > 60000;
+6. Dùng điều kiện OR
+Lấy nhân viên thuộc IT hoặc HR.
+SELECT * FROM employees WHERE dept = 'IT' OR dept = 'HR';
+7. Dùng điều kiện NOT
+Lấy nhân viên không thuộc phòng IT.
+SELECT * FROM employees WHERE dept <> 'IT';
+[Câu 8 không hiển thị trong ảnh.]
+9. Dùng toán tử IN
+Lấy nhân viên thuộc nhiều phòng ban.
+SELECT * FROM employees WHERE dept IN ('IT','HR');
+10. Dùng toán tử NOT IN
+Lấy nhân viên không thuộc phòng IT và HR.
+SELECT * FROM employees WHERE dept NOT IN ('IT','HR');
+11. Dùng toán tử LIKE
+Lấy nhân viên có tên bắt đầu bằng ‘A’.
+SELECT * FROM employees WHERE name LIKE 'A%';
+12. LIKE với ký tự đại diện (chứa)
+Lấy nhân viên có tên chứa ‘an’.
+SELECT * FROM employees WHERE name LIKE '%an%';
+13. Dùng IS NULL
+Lấy nhân viên chưa được gán quản lý.
+SELECT * FROM employees WHERE manager_id IS NULL;
+14. Dùng IS NOT NULL
+Lấy nhân viên đã có quản lý.
+SELECT * FROM employees WHERE manager_id IS NOT NULL;
+15. Dùng bí danh cột (alias)
+Đổi tên cột để dễ đọc hơn.
+SELECT name AS employee_name, dept AS department, salary AS monthly_salary FROM employees;

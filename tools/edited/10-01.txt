@@ -1,0 +1,32 @@
+AI là gì?
+AI (Artificial Intelligence) là lĩnh vực tạo ra các cỗ máy có thể thực hiện những nhiệm vụ thường đòi hỏi trí tuệ con người.
+Generative AI là gì?
+Generative AI là các mô hình AI có thể tạo ra nội dung mới như văn bản, hình ảnh, code, âm thanh, v.v., được học từ lượng dữ liệu rất lớn.
+1. AI vs ML vs DL vs GenAI
+• Artificial Intelligence — Máy móc có thể suy nghĩ và thực hiện các tác vụ thông minh.
+• Machine Learning — Học từ dữ liệu mà không cần lập trình tường minh.
+• Deep Learning — Mạng neural cho các mẫu phức tạp (dùng dữ liệu lớn).
+• Generative AI — Tạo nội dung mới (văn bản, hình ảnh, code, v.v.).
+2. Discriminative vs Generative AI
+• Mục tiêu — Phân loại / dự đoán dữ liệu có sẵn so với tạo dữ liệu mới.
+• Đầu ra — Nhãn hoặc lớp cố định so với nội dung mới (văn bản, hình ảnh, v.v.).
+• Ví dụ — Phát hiện spam, phân loại hình ảnh so với ChatGPT, DALL-E, GitHub Copilot.
+• Cách học — P(y|x) so với P(x) hoặc P(x|y).
+3. Traditional AI vs Generative AI
+Traditional AI dùng mô hình dựa trên luật hoặc mô hình dự đoán. Dữ liệu có cấu trúc (dạng bảng, hình ảnh). Đầu ra là phân loại, hồi quy, dự đoán. Ví dụ về ứng dụng gồm phát hiện gian lận, dự báo nhu cầu.
+Generative AI học phân phối dữ liệu để tạo nội dung mới. Dữ liệu lớn và đa dạng (văn bản, hình ảnh, v.v.). Đầu ra gồm văn bản, hình ảnh, code, âm thanh, video. Ví dụ gồm ChatGPT, Midjourney, Stable Diffusion.
+Generative AI hoạt động như thế nào?
+Đầu vào (Prompt) → Generative AI Model (LLM) → Đầu ra được tạo.
+Kiến thức đã học (từ dữ liệu huấn luyện) được đưa vào mô hình.
+“Viết một bài blog về RAG” → “RAG là một kỹ thuật giúp…”
+4. Ví dụ về Generative AI
+• Văn bản — ChatGPT, Claude, Gemini.
+• Hình ảnh — DALL-E, Midjourney, Stable Diffusion.
+• Code — GitHub Copilot, CodeLlama.
+• Âm thanh — ElevenLabs, AudioLM.
+• Video — Runway, Sora.
+5. Thuật ngữ chính
+Model — Hệ thống đã được huấn luyện, học các mẫu từ dữ liệu.
+Training — Quá trình học từ dữ liệu.
+Inference — Dùng mô hình đã huấn luyện để tạo ra đầu ra.
+Prompt — Đầu vào được đưa cho một mô hình generative.

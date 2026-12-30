@@ -1,0 +1,117 @@
+0002 !2 generate noise tokenize sample language prompts ground tune bias !6
+0003 @1106 generate tokenize sample context attn language prompts tune lora latency
+0004 @1110 neuron !3 tokenize language attn sample context back epoch
+0005 @1108 language prompts context sample json ground safe trace tune
+0006 @1109 vector dot knn index ingest chunk hybrid rank access
+0007 @1503 ingest ocr chunk vector index hybrid rerank ground trace rank tune
+0008 @1812 query hybrid rerank rank chunk context graph ground loop trace
+0009 @1818 !3 tune lora split epoch back prompts bias rollout
+0010 @1511 framework ingest query tools routes state trace json rollout
+0011 @1817 safe access ingest ground trace tools state bias rollout
+0012 !6 @1610 filters iou ocr noise vector attn language ground
+0013 !11 rollout latency parallel context trace rank bias tune access
+0014 @1503 !8 ground ingest index latency parallel access rollout trace
+0015 @1111 prompts json tools framework chunk vector ground trace safe
+0102 @1503 ingest chunk vector index hybrid rerank ground trace rank tune
+0103 @1106 generate sample context prompts tune lora ground trace bias
+0104 @1504 ocr ingest chunk context access vector index trace rank
+0105 @1505 chunk ocr context ingest query graph rank rerank trace
+0106 @1506 vector dot knn language tokenize index hybrid rank trace
+0107 @1507 index vector dot knn ingest access latency rank rollout
+0108 @1509 hybrid query vector index access rank rerank trace
+0109 @1510 rerank hybrid vector attn rank context trace access latency
+0110 @1513 query language hybrid graph ground context rank trace loop
+0111 @1108 context prompts ground sample json safe access trace bias
+0112 @1511 framework json ingest tools routes state loop trace rollout
+0113 @1503 query graph hybrid rerank chunk loop trace rank ground
+0114 @1514 graph query ocr !6 tools routes loop state ground
+0115 @1515 !10 rank ground trace threshold split bias rerank latency
+0116 @1517 trace ingest ground chunk index rank latency rollout bias
+0117 @1517 latency parallel context index ingest rank rerank trace rollout
+0118 @1516 access safe ingest ground state trace tools bias rollout
+0401 @1617 tools routes loop state parallel trace json safe latency !11
+1001 !2 generate noise sample tokenize tune !6 bias
+1002 @1106 generate tokenize context sample attn language latency
+1003 @1110 !3 neuron tokenize attn language context sample
+1004 @1108 prompts language json context sample ground safe
+1005 @1506 vector dot index knn hybrid rank ingest
+1006 @1503 chunk ingest vector hybrid ground trace rank
+1007 @1509 query hybrid rerank rank index graph trace
+1008 @1514 tools routes loop state parallel safe json
+1009 @1818 tune lora split rank bias trace safe !10
+1010 !6 generate noise ocr tools bias access rollout
+1102 !2 @1001 generate noise sample prompts bias tune
+1103 !1 !2 !3 mltypes generate noise sample !4
+1104 !3 neuron back chain epoch split filters !8
+1105 generate noise @1612 neuron !3 sample attn filters
+1106 @1613 generate tokenize sample language context attn tune
+1107 tokenize language context sample vector attn @1806
+1108 @1614 language prompts sample json context trace safe
+1109 @1506 vector dot language tokenize knn hybrid index
+1110 !3 @1003 neuron tokenize language attn sample context
+1111 @1808 prompts json tools framework context safe latency trace
+1112 @1503 ingest chunk hybrid rerank ground trace rank
+1113 @1813 rank bias trace ground safe split !10
+1114 !7 !8 bias access safe trace ground rollout
+1115 @1617 tools json routes loop state safe access
+1116 !8 prompts json ground rank trace latency rollout !11
+1502 @1503 ground ingest chunk vector hybrid tune trace
+1503 ingest chunk vector index hybrid rerank ground trace rank
+1504 ocr ingest chunk context access trace index
+1505 @1902 chunk ocr context ingest graph rank trace
+1506 @1109 vector dot language knn index hybrid rank
+1507 @1810 index vector knn ingest access latency rank
+1508 dot vector knn scale index hybrid rank
+1509 query hybrid vector index rank rerank graph
+1510 @1903 rerank hybrid attn rank trace context latency
+1511 framework @1512 ingest query tools state trace rollout
+1512 @1503 framework ingest vector json ground trace access
+1513 query chunk context graph hybrid rank trace
+1514 routes tools loop state parallel trace safe
+1515 !10 rank ground trace threshold bias rerank latency
+1516 @1913 ground access safe prompts trace bias ingest
+1517 !11 ingest index latency parallel trace access rollout
+1609 !6 language tokenize attn @1110 sample context vector
+1612 !2 generate noise @1105 sample language prompts bias
+1613 @1106 !3 tokenize attn language sample context tune latency
+1614 @1108 language prompts json sample context ground tune safe
+1615 dot vector knn @1507 index ingest hybrid rank
+1616 @1503 ingest chunk vector hybrid rerank ground rank trace
+1617 @0401 tools routes loop state parallel safe json !11
+1802 !2 generate noise sample prompts !6 bias
+1804 !2 !3 mltypes neuron back epoch split !10
+1805 @1110 !3 tokenize language attn neuron context sample
+1806 @1613 generate tokenize sample context attn tune latency
+1807 prompts language json context tune ground safe trace
+1808 @1111 json prompts tools framework context safe trace
+1809 @1506 dot vector tokenize language index hybrid rank
+1810 @1507 index vector ingest access latency rank rollout
+1811 @1503 ingest chunk vector index hybrid ground trace rank
+1812 hybrid query rerank context graph loop trace rank
+1813 rank ground trace bias access safe !10 rollout
+1814 @1617 tools routes parallel loop state safe trace
+1815 @1115 tools json framework access safe state loop
+1816 !5 query context state access ingest loop trace
+1817 safe access tools ground bias trace rollout
+1818 !3 tune lora back epoch split prompts rollout
+1819 !11 latency parallel context rollout trace bias access
+1820 !8 json ground rank trace loop rollout !12
+1902 @1504 ocr chunk ingest context rank trace
+1903 @1509 hybrid vector rerank rank latency trace
+1904 @1513 query graph language context hybrid ground
+1905 access ingest index safe ground trace
+1906 !10 rank rerank threshold ground trace bias
+1907 context tokenize chunk query ground rank
+1908 trace ingest index hybrid rank ground
+1909 @1503 tune query graph hybrid latency trace
+1910 routes plan tools parallel state loop
+1911 loop query trace graph ground latency
+1912 ground graph ingest access trace bias
+1913 ground prompts access trace tune safe
+1914 tools routes parallel latency state trace
+1915 routes parallel plan tools state loop
+1916 parallel state tools loop latency trace
+1917 state parallel tools access trace loop
+1918 routes state tools loop trace access
+1919 loop state latency trace query ground
+1920 parallel state trace ground tools loop

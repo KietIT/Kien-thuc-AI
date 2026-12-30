@@ -1,0 +1,339 @@
+# Mở bài · Lá thư bị chặn
+@Một quyết định có hậu quả
+mail|Phòng đào tạo|Đổi lịch bảo vệ sang thứ Sáu|Bản in miễn phí tại văn phòng khoa.|Đã chuyển vào thư rác
+Em vừa bỏ lỡ lịch bảo vệ khóa luận. Lá thư báo đổi lịch đã đến từ hôm qua, nhưng nó nằm trong thư rác. Em mở thư lên, đọc thấy dòng cuối cùng. Sinh viên được nhận bản in miễn phí tại văn phòng khoa.
+mail|Người gửi lạ|Nhận ngay quà miễn phí|Nhấn vào đây để nhận quà.|Đã chuyển vào thư rác
+Cũng trong thư mục ấy có một lá thư quảng cáo. Nhận ngay quà miễn phí, nhấn vào đây để nhận quà. Nếu em là người trực hộp thư, em sẽ giữ lại thư nào?~3
+list|Điểm chung|Cùng chứa từ “miễn phí”|Hai mục đích khác nhau|Cùng bị chặn
+Dễ quá, đúng không? Bây giờ thầy lấy mất địa chỉ người gửi, tiêu đề và cả câu văn. Thầy chỉ cho em biết mỗi thư đều chứa hai chữ miễn phí. Lúc này em còn chắc như vừa rồi không?
+@Bài toán của buổi học
+page|0
+Đây chính là khoảng cách giữa việc một người nhìn thấy vấn đề và việc người ấy diễn đạt vấn đề cho máy. Hôm nay em đặt tờ Nền tảng AI bên cạnh. Ta sẽ đi theo các số trên trang, từ góc trên bên trái xuống hết dải mũi tên phía dưới.
+list|Cuối buổi, em sẽ giải thích được|Máy dựa vào bằng chứng nào?|Máy đã học điều gì?|Có nên cho máy tự chặn thư?
+Thầy muốn cuối buổi em có thể đứng trước hội đồng, vẽ lại bộ lọc này, chỉ ra máy học ở đâu và giải thích vì sao một hệ thống đúng tới chín mươi tám phần trăm vẫn có thể không đáng dùng. Em lấy giấy, chừa một khoảng để lát nữa ta lập một bảng có bốn ô.
+
+# 1 · AI là gì?
+@Từ hành vi đến nhiệm vụ
+page|1
+Em nhìn phần tô xanh ở mục một. Học tập, lập luận, giải quyết vấn đề, hiểu ngôn ngữ và ra quyết định. Khi đọc một định nghĩa dài thế này, cách dễ hiểu nhất là lần lượt tìm một hành động quan sát được cho từng từ.
+list|Trí tuệ nhân tạo · AI|Đầu vào có thể quan sát|Nhiệm vụ cần thực hiện|Tiêu chí để chấm kết quả
+Trí tuệ nhân tạo là lĩnh vực nghiên cứu và xây dựng các hệ thống có thể làm những việc mà ta thường gắn với trí thông minh. Chẳng hạn, nhận ra hai câu có cách viết khác hẳn nhau nhưng cùng yêu cầu dời lịch. Để kiểm tra được năng lực ấy, em cần nói rõ máy nhận cái gì và phải trả về cái gì.
+@Hiểu ngôn ngữ trong ngữ cảnh
+list|Cùng một từ “đổi”|“Cho em đổi lịch bảo vệ.”|“Em không muốn đổi lịch nữa.”|Ý định nào đã thay đổi?
+Thử đọc hai dòng trên bảng. Cho em đổi lịch bảo vệ. Em không muốn đổi lịch nữa. Nếu em cứ tìm thấy chữ đổi là ghi nhận yêu cầu mới, điều gì xảy ra với thư thứ hai?~2
+list|Đọc cả cụm từ|Muốn đổi → yêu cầu mới|Không muốn đổi → giữ lịch|“Nữa” → có thể có yêu cầu trước
+Từ không đảo chiều ý định. Từ nữa còn gợi ý rằng có thể đã có yêu cầu trước đó. Nếu chưa biết lịch sử trao đổi, hệ thống nên hỏi lại em muốn giữ lịch gốc hay giữ lịch vừa đổi. Ở đây ta đo việc hiểu ngôn ngữ bằng khả năng lấy đúng ý định và phát hiện chỗ còn thiếu thông tin.
+@Lập luận và tìm phương án
+list|Hai điều kiện cùng phải đúng|Phòng trống lúc 9 giờ và 10 giờ|Hội đồng rảnh lúc 10 giờ và 11 giờ|Giờ hợp lệ là bao nhiêu?
+Giả sử em đã xác nhận muốn đổi. Phòng trống lúc chín giờ và mười giờ. Hội đồng rảnh lúc mười giờ và mười một giờ. Chọn một giờ mà cả hai điều kiện cùng đúng. Em thử tính nhẩm trước nhé.~3
+list|Lập luận từ các điều kiện|9 giờ · thiếu hội đồng|10 giờ · thỏa cả hai|11 giờ · thiếu phòng
+Còn lại mười giờ. Ta vừa lấy phần giao của hai tập hợp. Từ những điều đã biết và một quy tắc, ta suy ra kết luận mới. Đó là một ví dụ về lập luận. Em không cần cho máy xem hàng ngàn lịch cũ để nó thực hiện phép suy này.
+list|Tìm kiếm trong không gian phương án|Nhóm A → 9 giờ hoặc 10 giờ|Nhóm B → chỉ 9 giờ|Một phòng, mỗi lượt một nhóm
+Bây giờ đổi đề một chút. Phòng và hội đồng cùng rảnh cả hai giờ. Nhóm của em đi được cả chín lẫn mười giờ. Nhóm bạn chỉ đi được lúc chín giờ. Nếu máy xếp nhóm của em vào ô trống đầu tiên thì nhóm bạn sẽ thế nào?~3
+list|Thử, phát hiện xung đột, quay lui|A lúc 9 giờ → B hết chỗ|Trả lại ô 9 giờ|A lúc 10 giờ → B lúc 9 giờ
+Nhóm bạn hết chỗ. Ta phải quay lại quyết định trước, chuyển em sang mười giờ và dành chín giờ cho nhóm bạn. Từ việc kiểm tra một lịch, ta đã chuyển sang tìm một lịch hợp lệ trong nhiều khả năng. Đây là ý giải quyết vấn đề trên trang. Bài tìm kiếm ngay sau trang này sẽ đào sâu thao tác quay lui.
+@Học và quyết định
+list|Học từ phản hồi|Thư bị chặn → sinh viên khôi phục|Ghi nhận một trường hợp sai|Huấn luyện lại rồi đo trên thư mới
+Quay về hộp thư. Em bấm đây không phải thư rác. Đó là một tín hiệu phản hồi. Hệ thống có thể lưu lại, kiểm tra nhãn rồi dùng nhiều trường hợp như vậy để điều chỉnh mô hình. Nếu lần sau nó chỉ nhớ đúng mã lá thư cũ, em chưa có bằng chứng nó sẽ làm tốt hơn trên một lá thư mới.
+list|Ba tầng trong cùng một hệ thống|Dự đoán → điểm nghi ngờ|Quyết định → ngưỡng và ngoại lệ|Thực thi → gắn cờ hoặc chuyển thư
+Tách tiếp hai việc. Máy ước lượng một lá thư đáng ngờ đến đâu. Sau đó một quy tắc quyết định gắn cờ hay chuyển thư. Cùng một mức nghi ngờ, hộp thư cá nhân có thể chỉ hiện cảnh báo, còn hộp thư tiếp nhận quảng cáo lại chọn lọc mạnh tay hơn. Lý do là hậu quả của một lần sai khác nhau.
+list|Phép thử khi nghe từ “AI”|Tác vụ nào cần trí tuệ?|Cơ chế giải quyết là gì?|Kết quả được kiểm tra ra sao?
+Vậy một chương trình cứ đến tám giờ là gửi thông báo có phải AI không? Chỉ riêng việc chạy tự động theo đồng hồ chưa cho ta lý do để gọi nó là AI. Nếu chương trình còn suy ra thời điểm phù hợp từ lịch bận và sở thích của từng người, hãy chỉ rõ chính phần suy luận hoặc học ấy khi em mô tả sản phẩm.
+
+# 2 · Ba vòng tròn AI, ML và Deep Learning
+@Đọc hình từ ngoài vào trong
+page|2
+Nhìn sang góc trên bên phải. Em đặt đầu bút ở viền xanh lớn nhất và đi dần vào trong. Ba vòng trên ảnh nói về quan hệ bao hàm. Đừng đọc chúng như ba phiên bản phần mềm mà cứ ra đời sau là thay thế cái trước.
+rings|0
+Ở vòng ngoài, ta có những cách giải bài toán trí tuệ bằng cách biểu diễn tri thức, lập luận và tìm kiếm. Chẳng hạn bộ xếp lịch vừa rồi có thể duyệt các phương án theo ràng buộc do con người viết. Nếu nó không học quy tắc từ dữ liệu, ta đặt nó trong AI nhưng ngoài vùng học máy.
+rings|1
+Đến vòng xanh lá, học máy. Ở đây ta cho máy một dạng mô hình, một cách tính sai số và dữ liệu. Thuật toán sẽ tìm các tham số để cải thiện kết quả theo tiêu chí đã chọn. Người lập trình vẫn phải quyết định thu thập cái gì và chấm cái gì. Cụm không cần lập trình cụ thể trên ảnh có nghĩa là ta không phải viết tay từng trường hợp.
+rings|2
+Trong cùng là học sâu. Mô hình dùng nhiều tầng xử lý có thể học được, thường là các tầng của mạng nơ ron, để tạo ra những cách biểu diễn ngày càng phù hợp với nhiệm vụ. Muốn biết vì sao cần nhiều tầng, ta hãy tự làm thử một mô hình rất nhỏ trước.
+@Học từ tám lá thư
+table|Thư huấn luyện|Rác|Hợp lệ|Có “miễn phí”|3|1|Không có|1|3
+Thầy đưa em tám lá thư đã được gán nhãn. Đọc bảng theo hàng ngang. Trong bốn thư có chữ miễn phí, ba thư là thư rác và một thư hợp lệ. Trong bốn thư còn lại, một thư là thư rác và ba thư hợp lệ. Hãy kiểm tra tổng số trước khi tính bất cứ tỉ lệ nào.
+formula|Có “miễn phí”|3 / (3 + 1) = 75%|3 thư rác trong 4 thư có cụm từ này
+Nếu em chỉ được xem những thư có cụm từ ấy và phải đoán tỉ lệ thư rác, mẫu số là mấy?~2
+Thầy lấy ba chia cho bốn, được bảy mươi lăm phần trăm. Chia cho tám sẽ trả lời câu hỏi khác, đó là trong cả hộp thư có bao nhiêu phần vừa là thư rác vừa chứa cụm từ ấy.
+formula|Không có “miễn phí”|1 / (1 + 3) = 25%|1 thư rác trong 4 thư còn lại
+Làm tương tự cho nhóm thứ hai, ta được một phần tư. Ta vừa xây một bộ ước lượng rất thô bằng cách đếm tần suất trong từng nhóm. Cùng một chương trình đếm, nếu thay tập thư khác, hai con số mà nó lưu lại có thể thay đổi. Đó là phần học được từ dữ liệu.
+formula|Quy tắc ra quyết định|Điểm ≥ 50% → chặn|Sai 1 thư tốt và lọt 1 thư rác
+Đặt ngưỡng một nửa. Nhóm đầu bị chặn toàn bộ, nhóm sau đi qua toàn bộ. Em thử đếm số thư đúng ngay trên tám thư này.~3
+Ta chặn đúng ba thư rác và cho qua đúng ba thư tốt, tổng cộng sáu trên tám. Hai lỗi còn lại cho em biết chỉ dựa vào cụm miễn phí là chưa phân biệt được hết các trường hợp.
+@Vì sao thêm đặc trưng?
+list|Tín hiệu có trước lúc phân loại|Có cụm “miễn phí” hay không?|Nguồn thư đã được xác thực chưa?|Có yêu cầu bấm nhận quà không?
+Đặc trưng là một thông tin ta đưa cho mô hình để nó phân biệt các trường hợp. Có thể thêm tín hiệu xác thực nguồn gửi. Hãy phân biệt tên hiển thị Phòng đào tạo mà bất cứ ai cũng có thể gõ, với kết quả xác thực do hệ thống thư cung cấp. Cả tín hiệu xác thực cũng không bảo đảm nội dung luôn đúng.
+table|Trong nhóm có cụm từ|Rác|Hợp lệ|Nguồn đã xác thực|0|1|Nguồn khác|3|0
+Trên bốn thư của nhóm đầu, giả sử thư hợp lệ duy nhất đến từ nguồn đã xác thực, ba thư rác thì không. Ta tách tiếp theo nguồn và lập tức có hai nhánh thuần nhất. Vẽ mỗi câu hỏi thành một nút, mỗi câu trả lời thành một nhánh. Em đang nhìn thấy ý tưởng của cây quyết định.
+list|Cây quyết định · Decision Tree|Nút gốc → có cụm từ?|Nhánh có → kiểm tra nguồn|Lá → dự đoán cho từng nhóm
+Cây học máy có thể thử nhiều câu hỏi và chọn cách tách làm các nhóm con ít lẫn nhãn hơn. Trong ví dụ này thầy đã chọn câu hỏi cho dễ tính. Để gọi đó là quá trình học cấu trúc cây, cần để thuật toán so sánh các cách tách dựa trên dữ liệu.
+formula|Chỉ một lá thư mới|0 / 1 → 1 / 2|Một nhánh nhỏ rất dễ đổi kết luận
+Nếu mai có thêm một thư rác từ nguồn đã xác thực, tỉ lệ thư rác ở nhánh vừa rồi nhảy từ không trên một lên một trên hai. Một lần quan sát làm thay đổi kết luận đến thế thì ta nên dè dặt. Tách quá sâu có thể khiến cây nhớ chi tiết ngẫu nhiên của tập học. Đó là một biểu hiện của học quá khớp.
+
+# 2 · Từ một nơ ron tới học sâu
+@Tự tính một lượt dự đoán
+list|Mã hóa thành số|x = 1 nếu có cụm “miễn phí”|y = 1 nếu nguồn đã xác thực|Nếu không có tín hiệu, ghi 0
+Giờ thầy đổi cách mô hình hóa. Em viết hai ô lên giấy. Ô thứ nhất nhận một nếu nội dung có cụm miễn phí, không nếu không có. Ô thứ hai nhận một khi nguồn đã được xác thực. Với thư báo lịch, em điền một và một. Với thư quảng cáo giả định chưa xác thực, em điền một và không.
+formula|Điểm trước khi ra quyết định|s = 2x − 3y − 1|s ≥ 0 → nghi ngờ thư rác
+Đây là một phép tính ở đầu vào của một nơ ron. Lấy hai lần ô đầu trừ ba lần ô sau, rồi trừ thêm một. Hai và âm ba là trọng số minh họa do thầy chọn. Số âm một là độ lệch, tức điểm xuất phát ngay cả khi cả hai tín hiệu đều bằng không.
+formula|Thư báo lịch · x = 1, y = 1|2 × 1 − 3 × 1 − 1 = −2|−2 < 0 → cho qua
+Thay số cho thư của khoa. Hai trừ ba còn âm một, trừ thêm một được âm hai. Ta tạm cho thư đi qua vì điểm nằm dưới không. Dấu âm trước trọng số của nguồn gửi nói rằng khi giữ nguyên mọi thứ khác, nguồn đã xác thực làm giảm điểm nghi ngờ.
+formula|Thư quảng cáo · x = 1, y = 0|2 × 1 − 3 × 0 − 1 = 1|1 ≥ 0 → chặn
+Đến lượt em tính thư quảng cáo. Em có thể dừng hình và thay hai giá trị vào công thức.~3
+Ba nhân không biến mất, hai trừ một còn một. Lần này thư bị chặn. Điểm một ở đây không có nghĩa xác suất một trăm phần trăm. Đây chỉ là một điểm trên trục số. Ta phải biết mô hình xuất đại lượng gì trước khi diễn giải nó.
+@Máy sửa sai bằng cách nào?
+formula|Một ví dụ học trọng số|L = (w − 1)²|Đầu vào 1, mục tiêu 1, dự đoán w
+Có thể em đang thắc mắc, nếu thầy tự chọn trọng số thì máy học ở đâu? Ta thu nhỏ về đúng một trọng số để thấy một vòng cập nhật. Giả sử đầu vào bằng một, nhãn mong muốn bằng một. Dự đoán bằng trọng số nhân với đầu vào, nên ở đây nó bằng chính trọng số.
+formula|Bắt đầu với w = 0|(0 − 1)² = 1|Đạo hàm tại 0 bằng −2
+Lấy dự đoán trừ mục tiêu rồi bình phương, ta được hàm mất mát. Bình phương làm cho sai về hai phía đều bị phạt. Xuất phát ở không thì mất mát bằng một. Em hình dung đường cong hình cái bát, đáy nằm tại một. Từ vị trí không, dịch sang phải một chút thì ta đi xuống.
+formula|Bước học η = 0,25|0 − 0,25 × (−2) = 0,5|w mới = w cũ − η × độ dốc
+Độ dốc của hàm bình phương này bằng hai lần trọng số trừ mục tiêu, tức hai nhân với hiệu trong ngoặc. Ở điểm không, độ dốc bằng âm hai. Ta đi ngược chiều dốc bằng cách trừ đi tích của tốc độ học và độ dốc. Chọn tốc độ học một phần tư, trọng số mới bằng không phẩy năm.
+formula|Kiểm tra lại sau cập nhật|(0,5 − 1)² = 0,25|Mất mát giảm từ 1 xuống 0,25
+Tính lại nhé. Không phẩy năm trừ một, rồi bình phương, bằng một phần tư. Lỗi đã nhỏ đi. Nếu em lỡ cộng thay vì trừ độ dốc, trọng số thành âm một nửa và mất mát lên tới hai phẩy hai lăm. Đây là cách tự kiểm tra dấu khi em học hạ gradient.
+@Vì sao cần nhiều tầng?
+net|0
+Bây giờ nhìn bên trái sơ đồ. Mỗi nút đầu vào mang một con số. Mỗi đường nối có một trọng số. Một nút ở tầng tiếp theo gom các số đã nhân trọng số, cộng độ lệch, rồi đưa kết quả qua một hàm kích hoạt.
+net|1
+Chẳng hạn, hàm kích hoạt có thể giữ nguyên số dương và đưa số âm về không. Nếu em chỉ nhân hai lần rồi nhân ba lần thì vẫn có thể viết gọn thành nhân sáu. Tương tự, xếp nhiều phép biến đổi tuyến tính và cộng độ lệch vẫn gộp được thành một phép cùng dạng. Hàm phi tuyến ở giữa giúp mạng thoát khỏi giới hạn ấy.
+net|2
+Với văn bản, một cách hình dung là tầng đầu nhận ra những mẫu từ gần nhau, tầng sau kết hợp chúng với ngữ cảnh để phân biệt nhận bản in miễn phí với bấm nhận quà miễn phí. Đây là trực giác về biểu diễn phân tầng. Ta không mặc định mỗi nút trong mạng thật đều ứng với một khái niệm có tên rõ ràng.
+net|3
+Khi huấn luyện, sai số ở đầu ra được dùng để tính mức ảnh hưởng của các trọng số qua từng tầng bằng quy tắc dây chuyền. Đó là lan truyền ngược. Sau đó bộ tối ưu mới dùng các đạo hàm ấy để điều chỉnh trọng số. Khi thư mới đến, thông thường ta chỉ chạy chiều dự đoán và giữ nguyên tham số.
+@Chọn mô hình khi bảo vệ
+rings|2
+Nếu hội đồng hỏi có phải dữ liệu lớn thì đương nhiên là học sâu, em trả lời thế nào?~2
+Một cây quyết định học trên cả triệu thư vẫn là cây. Một mạng nhiều tầng học trên tập nhỏ vẫn là mạng sâu, dù kết quả có thể kém. Điều phân biệt ở đây là cấu trúc và cách học biểu diễn. Với tám lá thư, nên bắt đầu bằng cách đơn giản, xem xét lỗi và thu thập thêm dữ liệu trước khi đầu tư vào mạng lớn.
+
+# 3 · Phân loại theo khả năng
+@Hai câu hỏi rất khác nhau
+page|3
+Ở mục ba, thầy mời em dùng một tờ giấy che cột bên phải. Cột bên trái hỏi hệ thống làm được rộng đến đâu. Cột bên phải hỏi nó sử dụng thông tin như thế nào. Đây là hai cách mô tả ở mức khái niệm, không phải một tiêu chuẩn đo năng lực duy nhất. Ta sẽ thử đặt cùng một hệ thống vào cả hai cột.
+@Narrow AI · nhiệm vụ có giới hạn
+list|Narrow AI · AI hẹp|Nhận vào một lá thư|Trả ra điểm nghi ngờ|Không tự biết xếp lịch phòng
+Bộ lọc có thể chấm hàng triệu thư rất nhanh. Em thử đưa cho nó danh sách phòng trống và nhờ chia lịch bảo vệ. Nếu nó vẫn trả về một điểm nghi ngờ, em thấy ngay giới hạn. Năng lực cao ở một tác vụ không tự chuyển thành khả năng giải bất kỳ nhiệm vụ nào khác. Đó là ý của AI hẹp.
+list|Thử thay đổi nhiệm vụ|Thư tiếng Việt → thư tiếng Anh|Thư → ảnh chụp thư|Phân loại → lập lịch
+Thay thư tiếng Việt bằng tiếng Anh vẫn có thể là cùng nhiệm vụ trên một miền dữ liệu khác. Thay văn bản bằng ảnh lại đổi kiểu đầu vào. Còn yêu cầu xếp lịch làm thay đổi cả mục tiêu. Khi nghe ai nói mô hình tổng quát tốt, em nên hỏi họ đã thay đổi yếu tố nào trong ba yếu tố này.
+@General AI · khả năng chuyển giao
+list|General AI · AI tổng quát|Học kỹ năng mới|Vận dụng sang việc khác|Thích nghi với hoàn cảnh mới
+Ý tưởng trí tuệ tổng quát trên trang hướng tới khả năng học hỏi, suy luận và thích nghi trên phạm vi rộng, có thể so sánh với con người ở nhiều công việc trí tuệ. Hình dung một người chưa biết quy trình của khoa. Bạn ấy đọc quy chế, tự phát hiện chỗ mâu thuẫn, hỏi lại và vận dụng quy tắc vào trường hợp chưa từng thấy.
+list|Một màn trình diễn chưa đủ|Một cửa sổ trò chuyện|Nhiều công cụ phía sau|Cần thử nhiệm vụ mới độc lập
+Một trợ lý vừa dịch được thư vừa thêm lịch có thể đang gọi hai công cụ chuyên biệt. Giao diện thống nhất không cho ta biết bên trong có một năng lực chung đến đâu. Ta cần mô tả điều kiện đánh giá, mức hướng dẫn và khả năng học nhiệm vụ mới. Trên trang này, em hãy xem trí tuệ tổng quát như một mục tiêu nghiên cứu.
+@Superintelligent AI · giả thuyết
+list|Superintelligent AI · siêu trí tuệ|Vượt người ở một tác vụ|Khác với vượt trên phạm vi rộng|Khái niệm giả định
+Máy tính nhân hai số dài nhanh hơn thầy rất nhiều. Từ dữ kiện đó, em có thể kết luận nó là siêu trí tuệ không?~2
+Không. Khái niệm cuối cột trái nói tới năng lực vượt con người trên phạm vi trí tuệ rất rộng. Đây là một giả thuyết. Khi trả lời phỏng vấn, em đừng biến một kỷ lục ở một bài kiểm tra thành kết luận về mọi kỹ năng.
+
+# 3 · Phân loại theo chức năng
+@Reactive Machines · phản ứng
+page|31
+Bây giờ mở cột bên phải. Ta bắt đầu với máy phản ứng. Tưởng tượng thầy đưa từng lá thư qua một khe nhỏ. Sau mỗi lượt, thầy lấy lại thư và xóa sạch bảng. Máy chỉ còn thông tin của lá thư đang cầm cùng với quy tắc hoặc mô hình đã có.
+list|Thử nghiệm với hai hộp thư|Cùng một lá thư hiện tại|Lịch sử hai người khác nhau|Máy chỉ thấy dữ liệu hiện tại
+Cùng một thư quảng cáo gửi cho hai người. Một người đã đăng ký nhận, một người chưa từng đăng ký. Nếu mọi dữ liệu máy nhìn thấy giống hệt nhau và cách tính là tất định, điểm sẽ giống nhau. Đó là hạn chế của việc chỉ phản ứng với hiện tại.
+@Limited Memory · lịch sử hữu ích
+list|Thêm một cửa sổ lịch sử|30 ngày gần nhất|Đã mở thư từ nguồn này mấy lần?|Có lần nào đánh dấu rác không?
+Cho phép bộ lọc đọc thêm lịch sử ba mươi ngày của từng tài khoản. Với người đầu tiên, ta thấy mười lần mở thư. Với người thứ hai, ta thấy hai lần đánh dấu rác. Dù thư hiện tại giống nhau, đầu vào mở rộng đã khác. Hệ thống có thể đưa ra hai điểm khác nhau.
+list|Phân biệt hai loại thông tin|Trọng số → học từ tập huấn luyện|Lịch sử → trạng thái của người dùng|Xóa lịch sử có cần học lại?
+Có một bẫy ở đây. Mô hình đã từng được huấn luyện bằng thư cũ có đồng nghĩa với việc nó đang nhớ cuộc hội thoại của em không?~2
+Trọng số lưu những quy luật đã học chung. Còn lịch sử trong ví dụ là thông tin riêng được truy xuất khi xử lý yêu cầu. Ta có thể xóa lịch sử khỏi đầu vào mà không thay đổi trọng số. Khi thiết kế hệ thống, em hãy vẽ hai nơi lưu này tách nhau.
+list|Ví dụ xe tự hành trên trang|Một ảnh → vị trí xe phía trước|Hai thời điểm → thay đổi khoảng cách|Nhiều quan sát → ước lượng chuyển động
+Tương tự, một ảnh cho thấy chiếc xe trước mặt đang ở đâu. Nếu khoảng cách giảm từ hai mươi mét xuống mười lăm mét trong một giây, ta suy ra khoảng cách đang thu hẹp trung bình năm mét mỗi giây. Đây là tốc độ tương đối theo hướng khoảng cách, chứ chưa phải vận tốc tuyệt đối của xe kia.
+@Theory of Mind · góc nhìn người khác
+list|Ai đã biết lịch mới?|Lan đọc lịch cũ ở phòng A|Khoa chuyển sang phòng B|Lan chưa nhận được thông báo
+Mức tiếp theo trên trang thường được diễn đạt ngắn là hiểu cảm xúc. Ta hãy làm rõ hơn bằng một ví dụ về niềm tin. Lan đọc thông báo bảo vệ ở phòng A rồi tắt điện thoại. Sau đó khoa đổi sang phòng B. Nếu không có ai báo lại, Lan có khả năng đi tới phòng nào?~3
+list|Thực tế và niềm tin|Thực tế → phòng B|Lan có thể vẫn tin → phòng A|Hành động → nhắc Lan xác nhận
+Em biết phòng thật là B. Nhưng khi dự đoán hành động của Lan, em phải dùng thông tin mà Lan có thể đã biết, nên em dự đoán A. Khả năng suy xét niềm tin, ý định và góc nhìn của người khác rộng hơn việc phát hiện chữ buồn trong một tin nhắn. Một câu trả lời đúng cũng có thể do máy đã gặp dạng bài này nhiều lần.
+@Self-Aware AI · tự nhận thức
+list|Ba điều dễ nhầm với tự nhận thức|Dùng đại từ “tôi”|Báo tài nguyên sắp hết|Đưa ra độ tin cậy thấp
+Nếu trợ lý nói tôi không chắc, ta có nên coi đó là bằng chứng nó có ý thức về bản thân? Một chương trình đơn giản cũng có thể in ra câu ấy mỗi khi điểm thấp. Khả năng tự báo trạng thái kỹ thuật và khái niệm tự nhận thức ở cuối bảng là hai vấn đề riêng. Mục cuối này mang tính giả định.
+list|Xếp cùng một hệ thống theo hai trục|Nhiệm vụ → chỉ lọc thư|Trạng thái → dùng lịch sử 30 ngày|AI hẹp, có bộ nhớ giới hạn
+Giờ em thử xếp bộ lọc có lịch sử ba mươi ngày vào cả hai cột. Nó vẫn chỉ giải nhiệm vụ lọc thư, nên phạm vi hẹp. Nó sử dụng quan sát quá khứ khi dự đoán, nên trong cách chia minh họa này, ta mô tả nó có bộ nhớ giới hạn. Hai đáp án cùng đúng vì hai câu hỏi khác nhau.
+
+# 4 · Ngôn ngữ, thị giác và gợi ý
+@NLP · từ câu chữ đến dữ liệu
+page|4
+Mục bốn có sáu hàng. Ba hàng đầu là những việc em có thể gặp ngay trong một cổng thông tin sinh viên. Với mỗi hàng, ta sẽ ghi đầu vào, đầu ra và một cách phát hiện hệ thống làm sai.
+mail|Sinh viên|Xin đổi lịch|Em xin chuyển từ thứ Ba sang thứ Sáu, giữ nguyên phòng.|Cần đọc đúng hướng thay đổi
+Trong xử lý ngôn ngữ tự nhiên, em nhận câu này. Em xin chuyển từ thứ ba sang thứ sáu, giữ nguyên phòng. Ta cần một nhãn ý định là đổi lịch, một trường ngày cũ là thứ ba, một trường ngày mới là thứ sáu và một chỉ dẫn giữ nguyên phòng.
+list|Kiểm tra bằng cặp câu đối chứng|Từ thứ Ba sang thứ Sáu|Từ thứ Sáu sang thứ Ba|Cùng từ, ngược hướng thay đổi
+Thầy đổi chỗ hai ngày. Nếu hệ thống chỉ đếm từ, hai câu vẫn có cùng số lần xuất hiện của từng từ. Nhưng câu trả lời phải đảo chiều. Đó là lý do trật tự và quan hệ của từ quan trọng. Em vừa tạo một cặp kiểm thử chỉ thay đổi đúng điều muốn đo.
+list|Ba ứng dụng ngôn ngữ|Chatbot → hỏi rõ tuần nào|Dịch → giữ đúng ngày và hướng|Tóm tắt → giữ yêu cầu và ràng buộc
+Với chatbot, câu hỏi tiếp theo nên là thứ sáu của tuần nào nếu ngữ cảnh chưa có ngày. Với dịch thuật, bản dịch phải giữ đúng chiều đổi lịch. Với tóm tắt, lược mất cụm giữ nguyên phòng có thể khiến người xử lý đặt nhầm địa điểm. Cùng một câu nhưng ba tiêu chí chấm khác nhau.
+@Computer Vision · đọc biểu mẫu
+list|Một ảnh phiếu đăng ký|Phân loại → đây là loại phiếu gì?|Phát hiện → ô ngày nằm ở đâu?|OCR → trong ô viết gì?
+Nếu sinh viên không gõ câu mà chụp ảnh đơn, bài toán chuyển sang thị giác máy tính. Hình dung trên phiếu có hai ô, ngày lập đơn và ngày muốn đổi. Nhận ra đây là phiếu đổi lịch là phân loại ảnh. Vẽ khung quanh hai ô là phát hiện vị trí. Đọc các ký tự bên trong là nhận dạng chữ.
+table|Ô trên phiếu|Thật|Máy đọc|Ngày lập|12/05|12/05|Ngày mới|17/05|12/05
+Em xem bảng. Ngày lập là mười hai tháng năm, ngày mới là mười bảy tháng năm. Máy lại trả về ngày mười hai cho cả hai. Thầy sẽ không vội thay mô hình đọc chữ. Trước hết, ta mở hai vùng ảnh đã cắt. Nếu cả hai ảnh đều là ô ngày lập, lỗi nằm ở bước định vị hoặc ghép trường.
+list|Cách cô lập lỗi|Cắt đúng ô bằng tay|Chạy lại cùng bộ đọc chữ|So với kết quả trên ảnh tự cắt
+Nếu đưa đúng vùng cắt bằng tay mà máy vẫn nhầm chữ số bảy thành hai, lúc ấy mới xem độ mờ và bộ nhận dạng. Đây là cách kiểm tra từng thành phần, giữ nguyên phần còn lại để biết mình vừa sửa đúng nguyên nhân hay chưa.
+@Hệ gợi ý · chọn và xếp hạng
+list|Ba lịch có thể đề xuất|A · gần nhất, trùng giờ thi|B · xa hơn, đúng chuyên ngành|C · gần, còn trống
+Bây giờ hệ thống cần gợi ý lịch bảo vệ. Em có ba phương án. Lịch A gần nhất nhưng trùng giờ thi. Lịch B xa hơn và có hội đồng đúng chuyên ngành. Lịch C gần, còn trống và hội đồng vẫn đáp ứng yêu cầu tối thiểu. Việc đầu tiên là gì?~2
+list|Ràng buộc cứng trước, sở thích sau|Loại A vì trùng giờ thi|B và C đều khả thi|Xếp hạng theo mức độ phù hợp
+Loại A trước. Một điều bắt buộc như không trùng lịch thi không nên bị bù trừ chỉ vì phòng ở gần. Sau khi lọc điều kiện cứng, ta mới cho điểm sở thích để xếp hạng các ứng viên còn lại.
+table|Điểm từ 0 đến 10|Gần|Phù hợp|Lịch B|4|10|Lịch C|9|6
+Giả sử điểm thuận tiện của B là bốn, điểm phù hợp chuyên môn là mười. Với C, hai điểm lần lượt là chín và sáu. Cả hai tiêu chí cùng thang mười. Ta coi mức phù hợp chuyên môn quan trọng gấp đôi sự thuận tiện. Em thử tính tổng có trọng số.~3
+formula|Thuận tiện + 2 × phù hợp|B = 24     C = 21|4 + 2 × 10 so với 9 + 2 × 6
+B được bốn cộng hai lần mười, bằng hai mươi tư. C được chín cộng hai lần sáu, bằng hai mươi mốt. B đứng đầu. Nếu cho hai tiêu chí trọng số bằng nhau thì B được mười bốn, C được mười lăm. Thứ tự đảo lại. Em vừa thấy một lựa chọn thiết kế có thể làm thay đổi gợi ý.
+list|Điểm cao có ích thật không?|Gợi ý xuất hiện ở vị trí nào?|Sinh viên có chọn lịch không?|Lịch có bị hủy sau khi chọn?
+Cùng ý tưởng đó áp dụng cho phim, sản phẩm hoặc bài đọc. Khi đánh giá, lượt bấm có thể tăng chỉ vì một mục luôn nằm trên cùng. Hãy đo cả việc người dùng có hoàn tất mục tiêu sau khi bấm hay không. Trong ví dụ này, ta còn quan tâm lịch được chấp nhận rồi có bị hủy hay không.
+
+# 4 · Tự hành, y tế và tự động hóa
+@Hệ tự hành · vòng phản hồi
+page|41
+Ba hàng cuối đưa ta từ dự đoán sang một hệ thống có hành động thật. Em nhìn biểu tượng xe. Thầy lấy ví dụ một rô bốt chở tài liệu giữa hai phòng trong khoa. Ta cần nó nhận biết môi trường, chọn đường và điều khiển chuyển động.
+list|Một vòng điều khiển|Cảm nhận → thấy xe đẩy chắn lối|Lập kế hoạch → chọn hướng khác|Hành động → di chuyển, đo lại
+Ban đầu hành lang trống. Rô bốt lập một đường đi thẳng. Giữa chừng có người đẩy xe tài liệu ngang qua. Nếu rô bốt chỉ phân loại ảnh ban đầu là đường trống rồi chạy hết lộ trình, kết quả nhận dạng đúng ở thời điểm đầu vẫn có thể dẫn đến hành động sai về sau.
+formula|Ví dụ về độ trễ|1 m/s × 0,5 s = 0,5 m|Quãng đường đi trong lúc chờ xử lý
+Giả sử nó đi một mét mỗi giây và mất nửa giây từ lúc thu ảnh đến lúc có lệnh mới. Trong khoảng chờ ấy, nó đã đi thêm nửa mét nếu giữ nguyên tốc độ. Đây mới là phần do độ trễ, còn chưa tính quãng đường để dừng hẳn. Bởi vậy đánh giá một hệ tự hành phải xét cả tốc độ xử lý và phản hồi của hệ thống.
+@Y tế · phân biệt hai mẫu số
+list|Ví dụ giả lập trên 100 ảnh|10 ảnh có dấu hiệu cần xem lại|9 trong số đó được đánh dấu|6 ảnh khác cũng bị đánh dấu
+Ở hàng y tế, ta xét một bài toán giả lập để học cách đọc chỉ số. Có một trăm ảnh đã được chuyên gia gắn nhãn. Mười ảnh có dấu hiệu cần xem lại. Máy đánh dấu đúng chín trong số đó và đánh dấu nhầm thêm sáu ảnh. Em hãy trả lời hai câu hỏi khác nhau.
+formula|Trong nhóm cần xem lại|9 / 10 = 90%|Máy tìm thấy bao nhiêu?
+Câu đầu, trong các ảnh thật sự cần xem lại, máy tìm được bao nhiêu phần trăm? Ta đứng ở phía nhãn thật. Mẫu số là mười. Máy tìm đúng chín, tức chín mươi phần trăm. Còn một ảnh bị bỏ sót.
+formula|Trong nhóm máy đánh dấu|9 / (9 + 6) = 60%|Bao nhiêu cảnh báo là đúng?
+Câu thứ hai, nếu mở danh sách máy vừa đánh dấu, tỉ lệ ảnh đáng xem lại là bao nhiêu?~3
+Lần này em đứng ở phía đầu ra của máy. Có chín cộng sáu bằng mười lăm cảnh báo. Chín chia mười lăm chỉ còn sáu mươi phần trăm. Không có mâu thuẫn nào cả. Ta đã thay đổi nhóm dùng làm mẫu số.
+list|Phạm vi của kết luận|Đầu ra → cờ ưu tiên xem lại|Nhãn đối chiếu → chuyên gia|Chưa đủ để kết luận chẩn đoán
+Trong ví dụ này máy gợi ý thứ tự xem ảnh cho chuyên gia. Kết quả của phép tính chỉ mô tả tập ảnh giả định và nhiệm vụ đánh dấu. Không được suy rộng nó thành độ chính xác chẩn đoán. Lát nữa em sẽ gặp lại đúng hai mẫu số này trong hộp thư.
+@Doanh nghiệp · nối mô hình với quy trình
+list|Xử lý hóa đơn của khoa|Trích số hóa đơn và số tiền|Đối chiếu với đơn hàng|Đưa trường hợp lệch sang kiểm tra
+Cuối bảng là tự động hóa doanh nghiệp. Khoa mua thiết bị và nhận hóa đơn qua thư. Mô hình đọc ảnh lấy số hóa đơn và số tiền. Phần mềm tra đơn đặt hàng tương ứng, so sánh số tiền, kiểm tra hóa đơn này đã xử lý chưa. Có trường lệch thì đưa sang hàng chờ kiểm tra.
+list|Khi cùng một thư đến hai lần|Điểm nghi ngờ có thể giống nhau|Một hóa đơn chỉ được ghi nhận một lần|Kiểm tra bằng khóa nghiệp vụ
+Nếu cùng một thư được gửi lại hai lần, một bộ đọc hoàn hảo cũng có thể trích đúng cùng một số tiền đến hai lần. Trách nhiệm ngăn ghi nhận trùng thuộc về hệ thống lưu và xử lý giao dịch. Chẳng hạn ta kiểm tra tổ hợp nhà cung cấp, ký hiệu và số hóa đơn theo quy tắc của đơn vị.
+list|Ba đầu ra, ba cách xử lý|Bất thường → ưu tiên kiểm tra|Dự báo → ước lượng khối lượng việc|Quy tắc → ngăn xử lý trùng
+Một mô hình phát hiện bất thường có thể đẩy hóa đơn khác thường lên trước để kiểm tra. Một mô hình dự báo lại ước lượng tuần tới có bao nhiêu hóa đơn để bố trí người xử lý. Điểm bất thường chưa chứng minh gian lận. Khi trình bày kiến trúc, em hãy ghi rõ bộ phận nào dự đoán, bộ phận nào đối chiếu và ai được quyền quyết định.
+
+# 5 · Xác định bài toán và chuẩn bị dữ liệu
+@Bước 1 · thành công nghĩa là gì?
+page|5
+Giờ em nhìn sáu ô màu ở cuối trang. Ta sẽ làm như một nhóm đang nhận đề tài khóa luận. Đề bài ban đầu là xây dựng hệ thống AI lọc thư cho sinh viên. Nếu em bắt đầu ngay bằng câu em sẽ dùng mạng sâu, thầy sẽ hỏi lại, làm thế nào em biết sản phẩm của mình có ích?
+list|Đặc tả trước khi chọn mô hình|Đơn vị → một thư đến một người|Nhãn dương → thư rác|Hành động → gắn cờ, chưa xóa thư
+Ta thống nhất một mẫu là một thư đến một người nhận tại một thời điểm. Cùng một bản tin, người đăng ký có thể muốn đọc còn người chưa đăng ký lại không muốn. Do đó mô tả dữ liệu chỉ bằng nội dung thư sẽ bỏ mất bối cảnh. Ta tạm gọi thư rác là lớp dương để làm các phép tính tiếp theo.
+list|Một hợp đồng đánh giá giả định|Tìm được ít nhất 80% thư rác|Chặn nhầm tối đa 5 trong 1.000 thư|Theo dõi riêng thư từ khoa
+Giả sử khoa đặt hai yêu cầu trên mỗi đợt đánh giá một nghìn thư. Phát hiện ít nhất tám mươi phần trăm số thư rác thật. Đồng thời, có tối đa năm thư hợp lệ bị đưa nhầm vào thư rác. Đây là hai điều kiện trong bài tập của ta. Nếu chỉ đạt một điều kiện, nhóm chưa được bật chế độ tự chuyển thư.
+formula|Một đối thủ rất đơn giản|980 / 1.000 = 98%|Cho tất cả thư đi qua
+Trong một nghìn thư, giả sử chỉ có hai mươi thư rác. Thầy viết một chương trình không xem nội dung gì cả, thư nào cũng cho qua. Có bao nhiêu quyết định đúng?~3
+Chín trăm tám mươi. Chia cho một nghìn được chín mươi tám phần trăm. Vậy mà cả hai mươi thư rác đều lọt. Đây là lời giải cho câu hỏi đầu giờ, và cũng là lý do em phải so sánh với một phương án đơn giản ngay từ đầu.
+@Bước 2 · thu thập và gán nhãn
+page|51
+Ô thứ hai ghi thu thập và chuẩn bị dữ liệu. Thầy muốn em nghĩ tới ba mốc thời gian. Khi thư đến, khi người dùng xử lý thư và khi ta biết nhãn cuối cùng. Đặc trưng dự đoán phải có sẵn ở mốc đầu. Một số thông tin ở hai mốc sau có thể giúp gán nhãn.
+list|Dòng thời gian của một lá thư|08:00 → nhận thư|08:01 → hệ thống gắn cờ|09:30 → sinh viên khôi phục thư
+Tám giờ thư tới. Tám giờ một phút bộ lọc gắn cờ. Chín giờ rưỡi sinh viên khôi phục thư. Trong bảng dữ liệu cuối ngày có một cột đã khôi phục. Em có đưa cột ấy vào mô hình chạy lúc tám giờ không?~3
+list|Rò rỉ dữ liệu · Data leakage|Được dùng → thông tin khi thư đến|Để gán nhãn → phản hồi về sau|Không dùng tương lai để dự đoán
+Không. Đó là nhìn trước tương lai. Nếu dùng cột này để dự đoán, kết quả thử nghiệm có thể đẹp vì đáp án đã nằm trong đầu vào. Khi hệ thống chạy thật, cột ấy luôn chưa biết. Em có thể sử dụng phản hồi làm bằng chứng khi xác minh nhãn, nhưng phải loại khỏi đặc trưng của chính lần dự đoán đó.
+list|Chất lượng nhãn|Chưa mở ≠ thư rác|Chưa phản hồi ≠ dự đoán đúng|Bất đồng → đọc lại quy tắc gán nhãn
+Chuyện thứ hai, một thư chưa mở có phải là thư rác không? Có thể đơn giản là sinh viên đang thi. Ta cần quy tắc gán nhãn có ví dụ, kể cả trường hợp người nhận đăng ký bản tin. Chọn một phần mẫu cho hai người gán nhãn độc lập, xem họ bất đồng ở đâu rồi làm rõ hướng dẫn.
+list|Giảm rủi ro khi thu thập|Dùng thư mô phỏng để phát triển|Chỉ dùng dữ liệu được phép|Loại trường định danh không cần thiết
+Với khóa luận, em có thể bắt đầu bằng các thư mô phỏng như trong buổi học này. Nếu chuyển sang dữ liệu thật, phải xác định phạm vi được phép sử dụng, hạn chế người được xem và bỏ thông tin cá nhân không cần cho bài toán. Mã sinh viên chẳng hạn, thường không phải đặc trưng em muốn bộ lọc ghi nhớ.
+@Chia dữ liệu đúng với cách sử dụng
+list|Mô phỏng dự đoán tương lai|Tháng 1–3 → huấn luyện|Tháng 4 → chọn mô hình và ngưỡng|Tháng 5 → kiểm tra cuối
+Thầy chia thư theo thời gian. Ba tháng đầu để học, tháng tư để thử các cấu hình và chọn ngưỡng, tháng năm để kiểm tra cuối. Đó là ba vai trò của tập huấn luyện, tập xác thực và tập kiểm tra. Sau khi nhìn điểm tháng năm mà em tiếp tục sửa mô hình theo điểm ấy, em đã dùng tháng năm để điều chỉnh rồi.
+list|Kiểm tra sự trùng lặp|Cùng chiến dịch gửi 500 bản sao|Tách ngẫu nhiên → có thể gặp lại|Đo riêng trên chiến dịch chưa thấy
+Giả sử có năm trăm bản sao gần như giống hệt của một chiến dịch. Chia ngẫu nhiên từng thư dễ để cùng mẫu xuất hiện ở cả hai phía. Khi ấy ta kiểm tra trí nhớ nhiều hơn mức ta tưởng. Nếu câu hỏi nghiên cứu là nhận ra chiến dịch mới, hãy nhóm theo chiến dịch và đo riêng trên nhóm chưa từng xuất hiện khi học.
+list|Còn một nguồn rò rỉ kín đáo|Học từ điển trên tập huấn luyện|Giữ nguyên khi xử lý tháng 4 và 5|Ghi lại phiên bản của từ điển
+Ngay cả lúc tạo từ điển những từ thường gặp, em cũng chỉ đếm trên tập học. Nếu đếm trên cả tháng năm, những từ của tương lai đã góp phần quyết định cách biểu diễn hôm nay. Ta lưu từ điển cùng mô hình và áp dụng đúng bản ấy ở các tập sau.
+
+# 5 · Phát triển mô hình và chọn ngưỡng
+@Bước 3 · thiết kế một thí nghiệm
+page|52
+Sang ô thứ ba. Ta đã có mục tiêu, dữ liệu và cách chia. Thầy đề nghị thử một luật viết tay, một mô hình tuyến tính học từ tần suất từ và một mô hình có thể đọc ngữ cảnh. Cả ba phải được chấm trên cùng những lá thư với cùng định nghĩa thư rác.
+list|So sánh có kiểm soát|A · chỉ dùng nội dung thư|B · thêm kết quả xác thực nguồn|Giữ nguyên cách chia và cách chấm
+Trước khi chuyển sang mô hình to hơn, em thử một câu hỏi nhỏ. Tín hiệu xác thực nguồn gửi có giúp giảm chặn nhầm không? Chạy hai phiên bản giống nhau về thuật toán và quy trình, một bản không có tín hiệu và một bản có. Nếu thay cả mô hình, dữ liệu và ngưỡng cùng lúc, em sẽ khó giải thích nguyên nhân kết quả thay đổi.
+list|Đọc lỗi thay vì chỉ đọc điểm|Mở các lá thư hợp lệ bị chặn|Nhóm theo mẫu nội dung và nguồn|Kiểm tra giả thuyết trên dữ liệu khác
+Giả sử trong các thư bị chặn nhầm có nhiều thông báo học bổng. Thư học bổng và quảng cáo đều hay nói về ưu đãi miễn phí và thời hạn đăng ký. Ta có một giả thuyết để kiểm tra. Nguồn gửi có thể giúp tách hai nhóm này. Hãy đo trên một đợt học bổng khác trước khi nói rằng mô hình đã học được quy luật chung.
+@Điểm số trở thành hành động
+bars|0
+Mô hình vừa học cho mỗi thư một điểm từ không đến một. Ta giả sử điểm càng cao thì càng đáng ngờ. Em nhìn bốn thanh trên bảng. Hai thư rác nhận điểm không phẩy chín và không phẩy sáu. Hai thư tốt nhận không phẩy bảy và không phẩy hai. Thư của khoa chính là thanh có điểm không phẩy bảy.
+bars|1
+Đặt vạch ở không phẩy năm. Mọi thanh chạm hoặc vượt vạch đều bị chặn. Em đếm xem có bao nhiêu thư rác bị bắt, bao nhiêu thư tốt bị chặn nhầm.~3
+Cả hai thư rác đều bị bắt. Nhưng lá thư của khoa cũng bị chặn. Chỉ có thư tốt ở dưới cùng đi qua.
+bars|2
+Kéo vạch lên không phẩy tám. Bây giờ chỉ còn thanh đầu tiên vượt vạch. Ta cứu được thông báo của khoa, đổi lại một thư rác điểm không phẩy sáu đã lọt. Trọng số không hề đổi. Chỉ có quy tắc biến điểm số thành hành động thay đổi.
+bars|3
+Có ngưỡng nào vừa giữ được thư tốt không phẩy bảy vừa chặn được thư rác không phẩy sáu không?~4
+Muốn cho thư tốt qua thì ngưỡng phải cao hơn không phẩy bảy. Muốn bắt thư rác kia lại cần ngưỡng không vượt quá không phẩy sáu. Hai yêu cầu xung đột. Mô hình đã xếp sai thứ tự cặp này. Ta cần bằng chứng mới hoặc đưa trường hợp lưỡng lự cho người xem.
+@Chọn trên tập xác thực
+table|1.000 thư, 20 rác|Bắt đúng|Chặn nhầm|Ngưỡng 0,5|19|12|Ngưỡng 0,8|16|4
+Bỏ ví dụ bốn thư sang một bên. Đây là kết quả minh họa trên một nghìn thư của tháng tư, trong đó có hai mươi thư rác. Ngưỡng thấp bắt được mười chín nhưng chặn nhầm mười hai. Ngưỡng cao bắt được mười sáu, chặn nhầm bốn. Hãy dùng đúng hai điều kiện khoa đặt ra để chọn.~4
+formula|Điều kiện thứ nhất|16 / 20 = 80%|Điều kiện thứ hai cũng đạt vì 4 ≤ 5
+Ngưỡng thấp vi phạm giới hạn năm thư tốt dù tìm được nhiều thư rác hơn. Ngưỡng cao bắt đúng mười sáu trên hai mươi, vừa đủ tám mươi phần trăm và chặn nhầm bốn. Ta chọn ngưỡng cao trong hai ứng viên và khóa cấu hình trước khi đụng vào tập kiểm tra.
+
+# 5 · Đọc bảng sai số và kiểm thử
+@Bước 4 · dựng bảng từ lời kể
+page|53
+Đến ô thứ tư. Em lấy phần giấy để trống đầu giờ và kẻ một bảng hai hàng hai cột. Ta sẽ tự dựng bảng sai số từ đầu. Đừng học thuộc vị trí các ô vì nhiều tài liệu có thể đảo trục.
+matrix|0
+Hàng là sự thật, cột là quyết định của máy. Hàng trên gồm thư rác thật, hàng dưới gồm thư hợp lệ. Cột bên trái là máy chặn, cột bên phải là máy cho qua. Tháng năm ta có một đợt kiểm tra riêng cũng gồm một nghìn thư, trong đó hai mươi thư rác và chín trăm tám mươi thư hợp lệ.
+matrix|1
+Bộ lọc khóa từ tháng tư bắt được mười bảy thư rác. Em đặt số mười bảy ở giao điểm của hàng thư rác và cột chặn. Đó là dương tính thật. Còn bao nhiêu thư rác đi lọt?~2
+matrix|2
+Lấy hai mươi trừ mười bảy, còn ba. Ghi ba vào ô trên bên phải. Đây là âm tính giả, vì máy cho qua một thư thực tế là thư rác.
+matrix|3
+Bây giờ biết thêm máy chặn nhầm ba thư tốt. Ghi ba ở hàng dưới bên trái. Đây là dương tính giả, loại lỗi đã khiến em bỏ lỡ thông báo đầu giờ. Em tự điền ô cuối cùng rồi cộng cả bảng.~3
+matrix|4
+Chín trăm tám mươi trừ ba còn chín trăm bảy mươi bảy thư tốt đi qua. Tổng bốn ô là một nghìn. Kiểm tra thứ hai, cột chặn có hai mươi thư, cột cho qua có chín trăm tám mươi thư. Số thư bị chặn tình cờ bằng số thư rác thật, nhưng em thấy rõ hai nhóm này không trùng nhau.
+@Chọn mẫu số theo người đặt câu hỏi
+matrix|5
+Người quản lý hỏi trong tất cả thư rác, em bắt được bao nhiêu? Ngón tay em đi theo hàng trên. Mười bảy chia cho hai mươi bằng tám mươi lăm phần trăm. Chỉ số ấy gọi là độ bao phủ, hay recall.
+matrix|6
+Sinh viên hỏi khi em mở thư mục rác, bao nhiêu thư trong đó thật sự là rác? Lúc này ngón tay đi dọc cột trái. Mười bảy trên hai mươi cũng bằng tám mươi lăm phần trăm. Đó là độ chính xác trong nhóm dự đoán dương, hay precision.
+formula|Thử thay một ô|17 / (17 + 8) = 68%|Nếu chặn nhầm 8 thư, recall vẫn là 85%
+Hai số bằng nhau có dễ làm em tưởng chúng là một không? Thử giữ nguyên hàng trên, tăng số thư tốt bị chặn từ ba lên tám và giảm số thư tốt đi qua tương ứng. Độ bao phủ vẫn giữ nguyên, còn trong hai mươi lăm thư bị chặn chỉ có mười bảy thư rác. Tỉ lệ đúng của cảnh báo tụt xuống sáu mươi tám phần trăm.
+formula|Trở về bảng ban đầu|(17 + 977) / 1.000 = 99,4%|Đường cơ sở đạt 98% nhưng lọt cả 20
+Trở lại bảng gốc. Cộng hai ô đúng trên đường chéo, ta được chín trăm chín mươi tư, tức độ chính xác tổng thể chín mươi chín phẩy bốn phần trăm. So với cách cho qua tất cả, điều thay đổi quan trọng là ta đã bắt được mười bảy thư rác và trả giá bằng ba lần chặn nhầm.
+@Đã đủ bằng chứng để triển khai chưa?
+formula|Một mẫu dương ảnh hưởng bao nhiêu?|1 / 20 = 5 điểm %|Ít thư rác → kết quả dễ dao động
+Theo hai tiêu chí ban đầu thì đợt kiểm tra này đạt. Nhưng chỉ cần hai thư rác nữa bị bỏ sót là mười bảy giảm xuống mười lăm, tỉ lệ còn bảy mươi lăm phần trăm. Với hai mươi thư rác, mỗi thư tương ứng năm điểm phần trăm. Đừng hứa với hội đồng rằng tháng nào em cũng sẽ đạt đúng tám mươi lăm phần trăm.
+list|Bộ kiểm thử tình huống|Thư của khoa có chữ miễn phí|Thông báo thật chuyển tiếp từ nguồn lạ|Thư trống chỉ chứa một ảnh
+Trước khi chạy thật, ta còn cần kiểm tra thư quan trọng, thư chuyển tiếp bị mất tín hiệu nguồn ban đầu, và thư chỉ có ảnh. Nếu cả ba lần chặn nhầm đều rơi vào thông báo của khoa, chỉ số chung có thể đạt mà hậu quả lại không chấp nhận được. Đây là lý do ta cần xem lỗi theo từng nhóm.
+
+# 5 · Triển khai, giám sát và cải tiến
+@Bước 5 · nối mô hình vào hộp thư
+page|54
+Đến ô triển khai. Trên máy cá nhân, chương trình của em đọc một bảng thư có sẵn rồi in ra kết quả. Trên hệ thống thật, thư đến từng chiếc, đôi khi hàng trăm chiếc cùng lúc. Người nhận không thể chờ em mở máy chạy lại thí nghiệm. Ta phải quyết định điểm nào trong luồng nhận thư sẽ gọi mô hình.
+list|Đường đi của một lá thư|Tiếp nhận → chuẩn hóa nội dung|Mô hình → tính điểm nghi ngờ|Chính sách → chuyển thư hoặc gắn cờ
+Vẽ ba khối. Khối đầu kiểm tra dữ liệu và biến nội dung thành đúng dạng mà mô hình đã học. Khối giữa nhận đặc trưng rồi trả ra điểm. Khối cuối áp dụng ngưỡng, xử lý ngoại lệ và ghi nhận hành động. Nếu em tách như vậy, một thay đổi về chính sách không nhất thiết bắt cả nhóm huấn luyện lại mô hình.
+list|Kiểm tra tính nhất quán|Lúc học → chuyển về chữ thường|Lúc chạy → giữ nguyên chữ hoa|“MIỄN PHÍ” có thể thành từ lạ
+Một lỗi rất thật. Lúc học em chuyển hết về chữ thường, còn dịch vụ nhận thư lại giữ chữ hoa. Với bộ đếm từ phân biệt hoa thường, hai cách viết trên màn hình có thể được mã hóa khác nhau. Hãy lấy cùng một thư mẫu, so sánh từng đặc trưng giữa hai môi trường trước khi nghi ngờ mô hình.
+list|Đưa vào sử dụng từng bước|Chạy song song, chưa chuyển thư|Chỉ gắn cờ cho nhóm thử nghiệm|Có thể quay về cấu hình trước
+Ban đầu ta cho mô hình mới chạy song song. Nó ghi nhận quyết định giả định nhưng chưa thay đổi hộp thư. So sánh với nhãn đã kiểm tra, sau đó mới gắn cờ cho một nhóm nhỏ tự nguyện. Khi có sự cố, cần biết đang dùng phiên bản nào của mô hình, từ điển và ngưỡng để quay lại cấu hình ổn định.
+mail|Sự cố thử nghiệm|Dịch vụ chấm điểm quá hạn|Chưa có kết quả phân loại.|Giữ thư trong hàng chờ xử lý
+Giả sử dịch vụ tính điểm không trả lời kịp. Em có coi việc thiếu điểm là điểm không không?~2
+Nếu làm thế, em đã đánh đồng chưa biết với thư tốt. Trong bài tập này, ta lưu thư vào hàng chờ có giới hạn thời gian, ghi nhận sự cố và dùng quy trình dự phòng đã thống nhất. Điểm quan trọng là không âm thầm làm mất thư hoặc bỏ qua các bước kiểm tra khác.
+@Bước 6 · cái gì đang thay đổi?
+page|55
+Ô cuối cùng là giám sát và cải tiến. Em chia bảng theo dõi thành hai phần. Phần vận hành đo thời gian phản hồi, số lỗi và lượng thư chờ. Phần chất lượng đo những gì ta vừa tính, chẳng hạn bao nhiêu thư hợp lệ bị chặn nhầm sau khi có nhãn đối chiếu.
+table|Dấu hiệu theo tuần|Tuần 1|Tuần 2|Có “miễn phí”|5%|20%|Thư bị gắn cờ|2%|7%
+Tuần đầu, năm phần trăm thư có cụm miễn phí. Tuần sau tăng lên hai mươi phần trăm. Tỉ lệ gắn cờ cũng tăng. Em có thể khẳng định mô hình đang tệ đi không?~3
+list|Dịch chuyển dữ liệu · Data drift|Mùa học bổng bắt đầu?|Có chiến dịch quảng cáo mới?|Bộ đọc vừa đổi cách tách từ?
+Chưa thể. Có thể khoa đang tổ chức tuần lễ học bổng. Có thể vừa xuất hiện một đợt quảng cáo. Cũng có thể phần mềm tách từ vừa đổi. Ta đã quan sát biến đổi ở dữ liệu đầu vào, thường gọi là dịch chuyển dữ liệu. Cần xem thư mẫu và lịch thay đổi hệ thống trước khi kết luận.
+table|Trong thư có cụm từ|Trước|Sau|Số thư được xét|100|100|Thư rác thực sự|75|25
+Giả sử ta lấy hai nhóm thư cùng chứa cụm từ đó, mỗi nhóm một trăm thư. Trước đây bảy mươi lăm thư là rác. Sau này chỉ còn hai mươi lăm. Với đặc trưng đang xét, mối liên hệ giữa tín hiệu và nhãn đã thay đổi. Nếu thay đổi này được xác nhận trên dữ liệu đại diện, mô hình chỉ dùng tín hiệu ấy có thể đã lỗi thời.
+list|Bẫy phản hồi một chiều|Người dùng ít mở thư mục rác|Ít khiếu nại chưa chắc ít lỗi|Lấy mẫu kiểm tra ở cả hai phía
+Đặc biệt, ít người bấm khôi phục có thể chỉ vì ít người mở thư mục rác. Nếu chỉ học từ khiếu nại, em sẽ bỏ qua chính những lá thư mà sinh viên chưa từng thấy. Hãy thiết kế cách lấy mẫu có kiểm soát ở cả nhóm bị chặn và nhóm đi qua với quyền truy cập phù hợp.
+list|Vòng cải tiến khép kín|Tìm nguyên nhân → kiểm tra nhãn|Sửa dữ liệu, quy tắc hoặc mô hình|Đánh giá lại trên giai đoạn mới
+Nếu lỗi do tách từ, sửa bộ tách. Nếu do quy tắc gán nhãn mơ hồ, làm rõ hướng dẫn. Nếu quy luật thật sự thay đổi, thử cập nhật mô hình và đánh giá lại trên giai đoạn mới. Vẽ một mũi tên từ ô cuối về ô cần sửa. Đó là lý do trang gọi đây là vòng đời dù hình vẽ đi theo một hàng ngang.
+
+# 6 · Tổng kết và bảo vệ thử
+@Thử chuyển sang một bài toán mới
+page|6
+Em nhìn mục tổng kết rồi thử che cả trang lại. Ta sẽ kiểm tra xem em đã nắm được cách tư duy hay mới chỉ nhớ ví dụ thư rác. Đề mới là xây một trợ lý nhận ảnh chụp phiếu xin đổi lịch, kiểm tra lịch trống rồi đề xuất một khung giờ cho sinh viên xác nhận.
+list|Đề bài bảo vệ thử|Phần nào cần học từ dữ liệu?|Phần nào chỉ cần ràng buộc?|Em sẽ đo sai ở đâu?
+Em dành một lát để vẽ ba khối và ghi một lỗi có thể xảy ra bên dưới mỗi khối. Nếu có giấy, hãy tạm dừng video trước khi nghe thầy giải.~5
+list|Một cách thiết kế|Ảnh → vùng ngày và ký tự|Ngày + lịch → khung giờ khả thi|Xếp hạng → xin xác nhận
+Khối đầu dùng thị giác máy tính để tìm ô ngày và đọc ký tự. Mô hình học sâu là một lựa chọn nếu có dữ liệu phù hợp. Ta đo xem ngày đọc ra có khớp hoàn toàn với ngày trên phiếu không. Nếu chỉ đúng bảy trên tám ký tự, một ngày sai vẫn có thể làm hỏng cả lịch.
+list|Kiểm thử từng khối|Ngày sai → xem lại vùng ảnh|Trùng lịch → kiểm tra ràng buộc|Không ai chọn → xem lại xếp hạng
+Khối thứ hai lấy lịch đã xác nhận và tìm các ô trống thỏa điều kiện. Ta có thể dùng tìm kiếm và quy tắc, kiểm tra bằng các trường hợp xung đột đã biết. Khối cuối xếp thứ tự các lựa chọn. Nếu chưa có lịch sử, dùng tiêu chí minh bạch trước và theo dõi tỉ lệ chấp nhận. Sau khi người dùng xác nhận, hệ thống cần kiểm tra lại chỗ trống trước khi ghi.
+@Một câu trả lời trước hội đồng
+list|“Tại sao em không dùng học sâu cho tất cả?”|Nêu đúng nhiệm vụ|So sánh với cách đơn giản|Đưa bằng chứng và giới hạn
+Giả sử thầy phản biện hỏi, tại sao em không dùng học sâu cho toàn bộ hệ thống? Em thử trả lời thành tiếng trong ba câu. Rồi đối chiếu với cách trả lời sau đây.~4
+list|Câu trả lời mẫu|Nhận dạng ảnh cần xử lý biến thiên|Kiểm tra lịch có điều kiện rõ ràng|Đánh giá từng phần và toàn hệ thống
+Em dùng mô hình học từ dữ liệu cho phần nhận dạng vì ảnh có nhiều kiểu chữ, góc chụp và độ sáng. Với điều kiện không trùng lịch, em có thể kiểm tra trực tiếp trên dữ liệu đặt phòng nên em giữ quy tắc tường minh. Em sẽ so sánh độ chính xác đọc ngày, số lịch vi phạm ràng buộc và tỉ lệ đặt lịch thành công trước khi chọn cấu hình cuối.
+@Mẹo nhớ và lời giải đầu giờ
+list|Ba vòng, hai trục, sáu việc|AI ⊃ Machine Learning ⊃ Deep Learning|Phạm vi năng lực · cách dùng thông tin|Đặt bài → dữ liệu → học → thử → chạy → theo dõi
+Mẹo nhớ của buổi này là ba vòng, hai trục, sáu việc. Ba vòng từ ngoài vào trong là trí tuệ nhân tạo, học máy và học sâu. Hai trục hỏi làm được những gì và dùng thông tin ra sao. Sáu việc là đặt bài toán, chuẩn bị dữ liệu, học mô hình, kiểm thử, đưa vào sử dụng và theo dõi để cải tiến.
+mail|Phòng đào tạo|Đổi lịch bảo vệ sang thứ Sáu|Bản in miễn phí tại văn phòng khoa.|Cần kiểm tra nguồn và ngữ cảnh
+Trở lại lá thư đầu giờ. Khi ai đó đề nghị chỉ cần bỏ hai chữ miễn phí khỏi danh sách chặn, em đã có thể giải thích vì sao cách ấy lại để lọt thư quảng cáo. Hai thư có chung một tín hiệu, nên cần thêm bằng chứng để tách chúng. Sau đó phải xem cả những thư bị bỏ sót lẫn những thư bị chặn nhầm.
+formula|Câu hỏi mang vào khóa luận|Máy sai thì ai chịu thiệt?|Chọn cách đo từ hậu quả của quyết định
+Trước khi chốt một chỉ số cho khóa luận, em hãy viết ra một ví dụ máy làm sai và gọi tên người bị ảnh hưởng. Nếu em giải thích được tại sao lỗi ấy quan trọng, em đã có điểm xuất phát để chọn dữ liệu, cách chấm và cách triển khai phù hợp cho đề tài của mình.

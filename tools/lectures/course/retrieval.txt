@@ -1,0 +1,66 @@
+chunk|Cắt tài liệu mà vẫn giữ ngoại lệ|“Được đổi lịch” / “trừ tuần thi”~Đặt câu hỏi tuần thi có đổi lịch được không. Nguồn quy định được đổi lịch nếu báo trước hai ngày, trừ tuần thi. Nếu cắt ngay trước chữ trừ, đoạn đầu nghe rất đầy đủ nhưng dẫn đến đáp án sai. Vấn đề nằm ở ranh giới đoạn trước khi mô hình đọc.|1.000 token • cỡ 400 • lặp 100~Thử cắt máy móc. Đoạn đầu tính từ một tới bốn trăm. Đoạn hai bắt đầu từ ba trăm lẻ một, đoạn ba từ sáu trăm lẻ một. Tổng phải mã hóa một nghìn hai trăm token cho nguồn một nghìn. Cái giá của giữ liên kết là hai trăm token lặp.|Giữ mục cha và mã trang~Với văn bản quy định, thử giữ điều khoản cùng ngoại lệ. Lập chỉ mục câu nhỏ để khớp truy vấn, lấy nguyên mục cha để đọc. Với bảng, đưa tiêu đề và đơn vị theo mỗi nhóm hàng. So hai cách bằng những câu hỏi có đáp án nằm đúng ranh giới.
+vector|Tìm đoạn gần nghĩa|“Ô tô” và “xe hơi”~Đếm từ đúng mặt chữ, hai cụm này không chung từ nào. Mã hóa một nóng theo từ cũng đặt hai tên khác nhau lên hai trục vuông góc. Bộ mã hóa học từ nhiều ngữ cảnh có thể đặt chúng gần nhau vì chúng thường dùng thay thế cho nhau.|q = (1, 0) • A = (3, 4) • B = (1, 0)~Đây là tọa độ giả lập để tự tính. Tích vô hướng với A bằng ba, với B bằng một, nên theo tiêu chí này A đứng trước. Nhưng độ dài của A là năm. Chia cho tích hai độ dài thì điểm cô sin của A chỉ còn ba phần năm.|Cosine • B = 1 > A = 0,6~B cùng hướng truy vấn nên thắng khi so cô sin. Đổi cách đo có thể đảo kết quả. Khi chọn kho, hãy kiểm tra bộ mã hóa học với cách đo nào và đã chuẩn hóa chưa. Không được coi hai mô hình có cùng số chiều là dùng chung không gian.
+index|Tại sao không quét toàn kho?|1 triệu × 768 × 4 byte~Giả sử mỗi tọa độ lưu bốn byte. Riêng vector của một triệu đoạn cần hơn ba tỷ byte, chưa tính chỉ mục và bản sao. Quét đủ phải so với cả triệu đoạn cho từng câu hỏi. Ta giữ cách đó trên tập nhỏ làm chuẩn.|Cụm gần hoặc đồ thị láng giềng~Có thể gom các đoạn thành cụm rồi chỉ tìm trong vài cụm gần. Với HNSW, tưởng tượng đi đường lớn ở tầng thưa để tới đúng khu, sau đó đi từng phố ở tầng dày. Cả hai cách đều có nguy cơ bỏ lỡ một hàng xóm tốt.|Khớp 8 trong 10 → 80%~Lấy mười kết quả đầu của cách chính xác làm mốc. Cách gần đúng giữ được tám, vậy độ phủ so với mốc là tám mươi phần trăm. Tăng số ứng viên duyệt, đo lại thời gian và tỷ lệ này. Chỉ số ấy khác đánh giá mức hữu ích theo người đọc.
+hybrid|Tìm mã lỗi cùng lời giải thích|E42 • “không vào được lớp”~Câu hỏi có cả mã và mô tả. Cách từ khóa như BM25 coi trọng mã hiếm, điều chỉnh theo độ dài và hạn chế lợi ích khi từ lặp nhiều. Vector giúp nối không vào được lớp với từ chối truy cập. Ta giữ hai danh sách vì chúng có điểm mạnh khác nhau.|Từ khóa A B C • ngữ nghĩa C B D~Điểm của hai bộ tìm không cùng thang nên thử gộp theo hạng. Lấy ví dụ hằng số mười. Với mỗi danh sách có mặt, cộng một chia cho mười cộng thứ hạng của mục đó.|B = 2/12 • C = 1/13 + 1/11~B được khoảng không phẩy một sáu bảy. C nhỉnh hơn một chút. A chỉ xuất hiện một lần được một phần mười một. Dù vậy nếu mã E bốn hai là bắt buộc, hãy kiểm tra mã trong văn bản. Thứ hạng tổng không thay cho một điều kiện chính xác.
+rerank|Đúng chủ đề mà sai câu hỏi|Hỏi hạn nộp • tìm thấy hạn đăng ký~Hai thông báo cùng nhắc khóa luận và cùng học kỳ. Bộ tìm nhanh đưa thông báo đăng ký lên trước vì trùng nhiều chữ. Thông báo thứ hai mới chứa hạn nộp. Hãy nhìn động từ trong câu hỏi để thấy khác biệt.|Mã hóa riêng → đọc chung~Ta tính trước vector từng đoạn nên lúc hỏi chỉ mã hóa một câu. Sau khi lấy ứng viên, ghép lần lượt câu hỏi với từng đoạn vào bộ chấm chung. Mô hình lúc này có thể xét trực tiếp cặp từ nộp và đăng ký trong ngữ cảnh.|Đầu vào 20 → giữ 3~Giả sử mỗi cặp chấm mất năm mili giây nếu chạy tuần tự. Hai mươi cặp tốn một trăm mili giây ngoài thời gian tìm. Nếu thông báo đúng đứng thứ hai mươi mốt thì chấm lại không thể cứu. Cần đo riêng độ phủ trước khi chấm và thứ hạng sau khi chấm.
+query|Làm rõ câu hỏi nối tiếp|“Còn đợt hai thì sao?”~Lượt trước hỏi hạn nộp khóa luận đợt một của sinh viên ngành phần mềm. Nếu đưa riêng câu mới vào bộ tìm, thiếu cả đối tượng lẫn việc cần hỏi. Thay cụm đợt một bằng đợt hai, giữ nguyên ngành và loại thời hạn. Nếu chưa biết học kỳ, hỏi thêm thay vì tự điền.|Một ý → nhiều cách nói~Tìm thêm biến thể thời hạn gửi đồ án và ngày cuối nộp báo cáo. Lấy hợp các kết quả rồi bỏ trùng. Nếu tạo một câu trả lời giả định để tìm theo ngữ nghĩa, đừng dùng ngày do mô hình tự nghĩ ra làm bằng chứng.|Hai ý → hai truy vấn con~Nếu yêu cầu so hạn nộp và mẫu biểu giữa hai đợt, phải có đủ thông báo của cả hai. Tìm từng đợt, ghi ngày và mã biểu mẫu thành hai hàng rồi so. Khác với mở rộng, thiếu một nhánh sẽ làm phép so sánh chưa hoàn chỉnh.
+ground|Tìm đúng phiên bản để dẫn nguồn|Tài liệu A • hạn 10/6~Giả sử quy định ban đầu nêu hạn mười tháng sáu. Phụ lục B gia hạn đến mười hai tháng sáu nhưng chỉ cho sinh viên khóa hai mươi hai. Em sẽ trả lời thế nào nếu câu hỏi không ghi khóa? Chọn ngày mới nhất ngay lập tức là sai.|Tài liệu B • chỉ khóa 22~Đọc phạm vi và hiệu lực trước. Với khóa hai mươi hai, dẫn phụ lục B ở ngay sau ngày đã gia hạn. Với đối tượng khác còn thuộc quy định cũ, dùng A nếu vẫn hiệu lực. Khi thiếu khóa, trình bày hai điều kiện hoặc hỏi lại.|Khẳng định → đoạn hỗ trợ~Giả sử mô hình còn khẳng định phải nộp bản in. Tìm câu chứng minh trong A và B. Nếu không có, bỏ ý đó hoặc ghi chưa có căn cứ. Mã nguồn đúng định dạng không đồng nghĩa với nguồn thật sự hỗ trợ mọi câu.
+rank|Chấm bộ tìm trên một truy vấn|Đoạn đúng A C D • lấy B A E C~Có ba đoạn được người chấm xác nhận là liên quan. Bộ tìm trả về bốn đoạn theo thứ tự trên bảng. Đánh dấu từng vị trí, sai, đúng, sai, đúng. Ta tìm được hai và bỏ sót D.|Precision@4 = 2/4 • Recall@4 = 2/3~Trong bốn vị trí trả về có hai đúng, độ chính xác một nửa. Trong ba đoạn cần lấy được hai, độ phủ hai phần ba. Nếu chỉ lấy hai vị trí đầu, độ chính xác vẫn một nửa nhưng độ phủ giảm còn một phần ba.|RR = 1/2 • MRR = (1/2 + 1)/2~Kết quả đúng đầu tiên ở vị trí hai, nghịch đảo thứ hạng bằng một nửa. Nếu câu hỏi kế có mục đúng ngay đầu, trung bình hai nghịch đảo được ba phần tư. Đó là lý do gọi là trung bình chứ không lấy nghịch đảo của hạng trung bình.|nDCG • có xét mức liên quan~Nếu A chỉ giới thiệu chủ đề còn C chứa câu trả lời đầy đủ, ta muốn C lên trước. Gán nhãn nhiều mức, giảm trọng số vị trí thấp bằng lôgarit rồi chia cho điểm của thứ tự lý tưởng. Khi không có mục đúng phải quy định cách xử lý riêng.
+trace|Tìm lỗi mà không đoán mò|Câu chuẩn → đoạn chuẩn → đáp án~Chọn câu hỏi có nguồn đã xác minh và ghi rõ đáp án mong đợi. Chạy hệ thống, giữ mã đoạn, thứ hạng, phiên bản nguồn, thời điểm và thời gian từng bước. Nếu tập kết quả rỗng thì kiểm tra tài liệu có nạp thành công và còn trong phạm vi quyền hay không.|Thay riêng kết quả truy xuất~Giữ nguyên mô hình và chỉ dẫn, đưa thẳng đoạn đúng vào. Nếu đáp án được sửa, quay về kiểm tra cắt đoạn, viết lại truy vấn và xếp hạng. Nếu vẫn sai thì kiểm tra đoạn có bị cắt khi ghép, câu lệnh có mâu thuẫn hay mô hình đọc sai.|Đưa ca lỗi vào bộ kiểm thử~Chỉ thay một yếu tố mỗi lần rồi chạy lại cả nhóm câu từng đúng. Nếu tăng số đoạn lấy về giúp một câu nhưng làm nhiều câu khác nhiễu, chưa thể gọi đó là cải thiện. Đo cả tỷ lệ đúng lẫn thời gian chờ.
+access|Hai lớp cùng dùng một trợ lý|An thuộc lớp A, Bình thuộc lớp B~Giả sử hai người đều hỏi điểm khóa luận của tôi. Câu giống hệt nhau nhưng tài liệu được phép đọc khác nhau. Nếu chỉ dùng câu hỏi làm khóa bộ đệm, câu trả lời tạo cho An có thể bị dùng nhầm cho Bình.|Danh tính → lọc tài liệu → kiểm tra lại~Máy chủ lấy mã người và phạm vi từ phiên đã xác thực. Các đoạn giữ quyền của tài liệu cha. Lọc ngay khi truy xuất và kiểm tra lại trước khi gửi vào mô hình. Việc mô hình hứa không tiết lộ không thay được bước này.|Kiểm thử bằng hai tài khoản mẫu~Dùng hồ sơ giả lập của hai lớp. Chạy cùng truy vấn ở hai tài khoản với cả bộ đệm trống và đã có dữ liệu. Sau khi đổi quyền, kiểm tra lại kết quả cũ không còn được dùng. Nhật ký nên lưu mã kỹ thuật cần điều tra thay vì toàn văn điểm.
+ingest|Cập nhật một tài liệu đang dùng|Phiên bản 1 • 5 trang~Lưu mã nguồn ổn định, số trang, phiên bản, ngày hiệu lực và quyền đọc vào mỗi đoạn. Khi nhập lại cùng tệp, đối chiếu nội dung trước. Nếu cứ nối thêm, một đoạn lặp nhiều lần có thể chiếm hết kết quả đầu.|Phiên bản 2 • đổi trang 3, bỏ trang 5~So nội dung sau trích xuất. Mã hóa lại đoạn đã đổi và đoạn lân cận bị ảnh hưởng bởi phần chồng lấn. Xóa liên kết tới trang không còn hiệu lực. Nếu chỉ thêm vector mới thì câu hỏi vẫn có thể tìm thấy bản cũ.|Chuyển phiên bản sau kiểm tra~Đếm số trang, thử tìm một câu vừa đổi và một câu từng có ở trang đã bỏ. Khi các kiểm tra qua mới chuyển truy vấn sang chỉ mục mới. Nếu nạp lỗi giữa chừng, giữ phiên bản hoàn chỉnh trước và ghi nhận phần cần thử lại.
+graph|Truy vấn phải đi qua hai cạnh|An → đề tài X → phòng lab Y~Câu hỏi phòng nào phụ trách đề tài của An có thể không khớp một đoạn duy nhất. Tài liệu thứ nhất cho biết An làm đề tài X. Tài liệu thứ hai cho biết phòng Y quản lý X. Lưu mỗi quan hệ với mã nguồn riêng.|Nối bằng mã đề tài~Bắt đầu ở An rồi lần theo cạnh làm đề tài. Dùng đúng mã X để tìm cạnh quản lý. Nếu ghép theo tên rút gọn thì hai đề tài trùng tên có thể bị nhập thành một. Phải kiểm tra định danh và thời gian hiệu lực của cả hai cạnh.|Trả lời và giải thích~Kết luận Y kèm hai nguồn. Nếu người hỏi không có quyền đọc một cạnh, không nên suy diễn qua dữ liệu bị hạn chế. Với câu hỏi chỉ cần một điều khoản, truy xuất đoạn thông thường có thể nhanh và dễ bảo trì hơn dựng đồ thị.
+1615 vector:2 dot:4 index
+1616 ground:2 chunk:3 rank trace
+1005 vector:2 index hybrid
+1006 chunk:3 ground trace
+1007 hybrid:1 rerank:3 rank
+1109 vector:2 dot language
+1112 ground:2 hybrid trace
+1502 ground:2 tune chunk
+1503 ingest:1 rerank:2 ground trace
+1504 ocr:2 ingest chunk
+1505 chunk:2 context ingest
+1506 vector:2 language dot
+1507 index:2 ingest access
+1508 dot:2 vector knn
+1509 hybrid:2 query rank
+1510 rerank:2 hybrid rank
+1511 @1512:2 ingest query trace
+1512 ingest:2 json trace
+1513 query:2 chunk context
+1515 rank:2 ground trace
+1516 ground:2 access trace
+1809 vector:2 dot @1506
+1810 index:2 vector ingest
+1811 ground:2 chunk trace
+1812 hybrid:1 query:2 rerank context
+1813 rank:2 ground trace
+1902 chunk:2 ocr ingest
+1903 hybrid:2 rerank rank
+1904 query:2 graph ground
+1905 access:2 ingest ground
+1906 rank:2 rerank trace
+1907 context:2 chunk ground
+1908 trace:2 ingest ground
+1909 tune:2 query graph
+1912 ground:2 graph trace
+1913 ground:2 access trace
+0006 vector:5 index:9 hybrid:12 rank
+0007 ground:4 ingest:5 chunk:7 tune:12 trace
+0008 hybrid:2 rerank:3 query:6 chunk:9 graph:11 trace
+0102 ground:4 @1503:6 tune:10 trace
+0103 sample:4 tune:8 context:11 ground
+0104 ocr:5 chunk:10 ingest
+0105 chunk:6 context:9 @1513:12 ocr:14 rank
+0106 vector:3 dot:6 language:12 trace
+0107 index:6 vector:9 ingest:12 access
+0108 hybrid:6 rank:8 access:10 rerank
+0109 rerank:5 rank:8 context:12 trace
+0110 query:6 context:9 graph:11 ground
+0111 context:5 ground:9 sample:13 access
+0113 @1503:2 trace:4 query:8 graph:11 ground
+0114 graph:6 query:10 ocr:13 @1610
+0115 rank:5 ground:8 trace:13 threshold
+0116 trace:5 ingest:7 ground:9 rank
+0118 access:6 ingest:8 ground:12 @1817
