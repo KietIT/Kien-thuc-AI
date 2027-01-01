@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, useLayoutEffect } from "react";
 import { Lightbulb, RotateCcw } from "lucide-react";
 import durations from "./lessonTimes.json";
 
@@ -112,7 +112,22 @@ function Player({
   const [current, update] = useState(0);
   const [error, fail] = useState(false);
   const [missing, report] = useState(false);
-  const [speed, setSpeed] = useState(1);
+  // Keep the old shared preference for quick reviews only.
+  const speedKey = pilot ? "atlas:speed:pilot" : "atlas:speed";
+  const [speed, setSpeed] = useState(() => {
+    try {
+      const saved = Number(localStorage.getItem(speedKey));
+      if (saved >= 0.5 && saved <= 2) return saved;
+    } catch {}
+    return pilot ? 0.8 : 1;
+  });
+  useLayoutEffect(() => {
+    const video = player.current;
+    if (!video) return;
+    video.preservesPitch = true;
+    if (video.defaultPlaybackRate !== speed) video.defaultPlaybackRate = speed;
+    if (video.playbackRate !== speed) video.playbackRate = speed;
+  }, [speed]);
   const source = (pilot ? "/pilot/" : "/lessons/") + id;
   const version = asset?.[0] ?? 1;
   const suffix = version === 1 ? "" : "-" + asset?.[1];
@@ -189,15 +204,13 @@ function Player({
           try {
             const t = Number(localStorage.getItem(key));
             if (t > 0 && t < v.duration - 1) v.currentTime = t;
-            const rate = Number(localStorage.getItem("atlas:speed"));
-            if (rate >= 0.5 && rate <= 2) v.playbackRate = rate;
           } catch {}
           fail(false);
         }}
         onRateChange={({ currentTarget: v }) => {
           setSpeed(v.playbackRate);
           try {
-            localStorage.setItem("atlas:speed", String(v.playbackRate));
+            localStorage.setItem(speedKey, String(v.playbackRate));
           } catch {}
         }}
         onTimeUpdate={({ currentTarget: v }) => {
@@ -236,7 +249,7 @@ function Player({
                 player.current.playbackRate = Number(e.target.value);
             }}
           >
-            {[...new Set([0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, speed])]
+            {[...new Set([0.5, 0.75, 0.8, 0.9, 1, 1.25, 1.5, 1.75, 2, speed])]
               .sort((a, b) => a - b)
               .map((v) => (
                 <option key={v} value={v}>
