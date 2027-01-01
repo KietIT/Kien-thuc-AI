@@ -6,21 +6,28 @@ from collections import Counter
 from studio import texts
 def inspect(path,meta,full):
     with av.open(str(path)) as f:
-        vs,a=f.streams
+        vs,a=f.streams.video[0],f.streams.audio[0]
         assert (vs.cctx.width,vs.cctx.height,vs.cctx.name,a.cctx.name)==(1920,1080,'h264','aac'),path
-        for s in f.streams:
+        for s in (vs,a):
             s.cctx.thread_count=2
             assert abs(float(s.duration*s.time_base)-meta['duration'])<.16,path
+        chapters=f.chapters()
+        if chapters:
+            starts=[c for i,c in enumerate(meta['cues']) if not i or c['chapter']!=meta['cues'][i-1]['chapter']]
+            assert len(chapters)==len(starts),path
+            for section,c in zip(chapters,starts):
+                assert section['metadata']['title']==c['chapter'],path
+                assert abs(float(section['start']*section['time_base'])-c['start'])<.01,path
         times=[]
         samples=[]
         if full:
-            for frame in f.decode():
+            for frame in f.decode(vs,a):
                 if isinstance(frame,av.VideoFrame):times.append(frame.time)
                 else:samples.append(frame.to_ndarray().ravel())
             samples=np.concatenate(samples)
         else:
             last=[-1,-1]
-            for p in f.demux():
+            for p in f.demux(vs,a):
                 if not p.size:continue
                 idx=p.stream.index
                 assert p.pts>last[idx],(path,p.pts,last)

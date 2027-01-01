@@ -49,7 +49,9 @@ Website đã có dữ liệu tĩnh, không cần Python hay GPU để sử dụn
 
 ## Video bài giảng
 
-Mỗi trang có **Học chi tiết** trong `public/pilot` và **Ôn nhanh** trong `public/lessons`. Tổng cộng 824 MP4, khoảng 13,4 GB. Bản chi tiết của 412 trang dài khoảng 65 giờ 37 phút. Chọn chương hoặc từng bước bên dưới video để tua. Thời điểm xem tiếp được lưu riêng cho từng phiên bản trên trình duyệt. Bản chi tiết mặc định mở khi vào trang.
+Mỗi trang có **Học chi tiết** trong `public/pilot` và **Ôn nhanh** trong `public/lessons`. Bộ [Học chi tiết](https://github.com/KietIT/Kien-thuc-AI/releases/tag/media-v2) gồm 412 bài, tổng cộng khoảng 82 giờ 38 phút. Giọng đọc chậm và khoảng nghỉ nằm trong MP4. Tốc độ ban đầu là 1×. Các bài [Ôn nhanh](https://github.com/KietIT/Kien-thuc-AI/releases/tag/media-v1) giữ nguyên. Chọn chương hoặc từng bước bên dưới video để tua. Thời điểm xem tiếp được lưu riêng cho từng phiên bản trên trình duyệt. Bản chi tiết mặc định mở khi vào trang.
+
+Khi khôi phục từ bản sao lưu cũ, dùng tệp Học chi tiết từ `media-v2` theo mã SHA-256 trong `src/detailedMedia.json`. Ví dụ, lưu tệp `pilot-16-02-<sha256>.mp4` thành `public/pilot/16-02.mp4`. Mốc chương mới áp dụng cho bản thu này. Nếu muốn dùng bản trực tuyến, có thể chạy từ bản clone mới, không cần tải MP4.
 
 Ngoài bài mẫu được viết liền mạch, các bài chi tiết dùng chương chọn theo trang, gồm phần dẫn trên ảnh, bài giải, tình huống thực hành, câu hỏi có khoảng dừng và mẹo nhớ. Bài cùng khái niệm có thể chia sẻ chương. Các trang có vùng phỏng vấn tách sẵn có thêm mốc tua đến từng vùng. Số thứ tự vùng tính từ đầu ảnh. Trang bìa giới thiệu bộ và xem trước một số bài.
 

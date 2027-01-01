@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect, useLayoutEffect } from "react";
 import { Lightbulb, RotateCcw } from "lucide-react";
 import durations from "./lessonTimes.json";
+import detailedMedia from "./detailedMedia.json";
 
 type Cue = {
   start: number;
@@ -68,7 +69,13 @@ export function LessonVideo({ id, title }: LessonProps) {
   }, [id]);
   if (!index) return <p role="status">Đang tải video…</p>;
   const lengths = (durations as Record<string, number[]>)[id];
-  const detailed = index["pilot-" + id];
+  // Use the matching narration if the live index times out or is still on v1.
+  const live = index["pilot-" + id];
+  const bundled = (detailedMedia as Record<string, string>)[id];
+  const detailed: Asset | undefined =
+    remote && bundled && (!live || live[0] === 1)
+      ? [2, bundled, lengths[0]]
+      : live;
   const quick = index["lessons-" + id];
   const hasPilot = Boolean(lengths || detailed);
   const both = hasPilot && Boolean(lengths || quick);
@@ -112,14 +119,14 @@ function Player({
   const [current, update] = useState(0);
   const [error, fail] = useState(false);
   const [missing, report] = useState(false);
-  // Keep the old shared preference for quick reviews only.
-  const speedKey = pilot ? "atlas:speed:pilot" : "atlas:speed";
+  // The previous narration used 0.8×. Start the re-recorded lessons at 1×.
+  const speedKey = pilot ? "atlas:speed:pilot:v2" : "atlas:speed";
   const [speed, setSpeed] = useState(() => {
     try {
       const saved = Number(localStorage.getItem(speedKey));
       if (saved >= 0.5 && saved <= 2) return saved;
     } catch {}
-    return pilot ? 0.8 : 1;
+    return 1;
   });
   useLayoutEffect(() => {
     const video = player.current;

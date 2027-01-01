@@ -15,7 +15,12 @@ def verify(k,folder=output):
     cues=meta['cues']
     if folder!=output:
         from pilot import plan
-        assert [{a:b for a,b in c.items() if a not in ('start','end')} for c in cues]==plan()
+        # The recorded pauses may be longer than the minimum in the script.
+        planned=plan()
+        assert len(cues)==len(planned)
+        for cue,line in zip(cues,planned):
+            assert {k:v for k,v in cue.items() if k not in ('start','end','pause')}=={k:v for k,v in line.items() if k!='pause'}
+            assert cue['pause']>=line['pause']-.3 and cue['pause']<cue['end']-cue['start']
         assert all(c['end']==d['start'] for c,d in zip(cues,cues[1:]))
         assert len(set(c['chapter'] for c in cues))==13
         assert sum(c['region']==-1 for c in cues)==1
@@ -34,7 +39,7 @@ def verify(k,folder=output):
             assert abs(meta['duration']-float(stream.duration*stream.time_base))<.16,k
         frames=[]
         sound=[]
-        for frame in container.decode():
+        for frame in container.decode(video,audio):
             if isinstance(frame,av.VideoFrame):
                 frames.append(frame.time)
             else:
